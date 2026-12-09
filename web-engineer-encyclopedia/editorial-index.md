@@ -15,7 +15,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 01-005 | IPv6 | F | 未執筆 |
 | 01-006 | ソケット | B | 未執筆 |
 | 01-007 | ポート | F | 未執筆 |
-| 01-008 | 3ウェイハンドシェイク | A | 未執筆 |
+| 01-008 | 3ウェイハンドシェイク | A | [個別初稿](entries/01-network.md) |
 | 01-009 | 4ウェイ接続終了 | B | 未執筆 |
 | 01-010 | TCP状態遷移 | B | 未執筆 |
 | 01-011 | TIME_WAIT | B | 未執筆 |
@@ -68,7 +68,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 02-001 | DNS名前解決 | A | 未執筆 |
+| 02-001 | DNS名前解決 | A | [個別初稿](entries/01-network.md) |
 | 02-002 | スタブリゾルバ | B | 未執筆 |
 | 02-003 | 再帰リゾルバ | B | 未執筆 |
 | 02-004 | 権威DNS | B | 未執筆 |
@@ -116,9 +116,9 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
 | 03-001 | HTTP/1.0 | B | 未執筆 |
-| 03-002 | HTTP/1.1 | A | 未執筆 |
-| 03-003 | HTTP/2 | A | 未執筆 |
-| 03-004 | HTTP/3 | A | 未執筆 |
+| 03-002 | HTTP/1.1 | A | [個別初稿](entries/01-network.md) |
+| 03-003 | HTTP/2 | A | [個別初稿](entries/01-network.md) |
+| 03-004 | HTTP/3 | A | [個別初稿](entries/01-network.md) |
 | 03-005 | リクエストターゲット | B | 未執筆 |
 | 03-006 | ステータスコード | F | 未執筆 |
 | 03-007 | HTTPメソッドの安全性 | B | 未執筆 |
@@ -198,16 +198,16 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 04-001 | TLSハンドシェイク | A | 未執筆 |
+| 04-001 | TLSハンドシェイク | A | [個別初稿](entries/01-network.md) |
 | 04-002 | TLS 1.2 | B | 未執筆 |
 | 04-003 | TLS 1.3 | B | 未執筆 |
 | 04-004 | HTTPS | F | 未執筆 |
-| 04-005 | 証明書チェーン | A | 未執筆 |
+| 04-005 | 証明書チェーン | A | [個別初稿](entries/01-network.md) |
 | 04-006 | ルートCA | B | 未執筆 |
 | 04-007 | 中間CA | B | 未執筆 |
 | 04-008 | 信頼ストア | B | 未執筆 |
 | 04-009 | 自己署名証明書 | B | 未執筆 |
-| 04-010 | CSR | A | 未執筆 |
+| 04-010 | CSR | A | [個別初稿](entries/01-network.md) |
 | 04-011 | ワイルドカード証明書 | B | 未執筆 |
 | 04-012 | SAN | B | 未執筆 |
 | 04-013 | SNI | B | 未執筆 |
@@ -241,18 +241,18 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 05-001 | WebSocket | A | 未執筆 |
+| 05-001 | WebSocket | A | [個別初稿](entries/01-network.md) |
 | 05-002 | WebSocketハンドシェイク | B | 未執筆 |
 | 05-003 | WebSocketフレーム | B | 未執筆 |
 | 05-004 | Ping/Pong | B | 未執筆 |
 | 05-005 | Heartbeat | B | 未執筆 |
 | 05-006 | 再接続処理 | B | 未執筆 |
-| 05-007 | SSE | A | 未執筆 |
+| 05-007 | SSE | A | [個別初稿](entries/01-network.md) |
 | 05-008 | EventSource | B | 未執筆 |
 | 05-009 | Last-Event-ID | B | 未執筆 |
 | 05-010 | ポーリング | B | 未執筆 |
 | 05-011 | ロングポーリング | B | 未執筆 |
-| 05-012 | WebRTC | A | 未執筆 |
+| 05-012 | WebRTC | A | [個別初稿](entries/01-network.md) |
 | 05-013 | ICE | B | 未執筆 |
 | 05-014 | STUN | B | 未執筆 |
 | 05-015 | TURN | B | 未執筆 |
@@ -269,7 +269,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 05-026 | MCU | C | 未執筆 |
 | 05-027 | WebTransport | C | 未執筆 |
 | 05-028 | Socket.IO | C | 未執筆 |
-| 05-029 | Web Push | A | 未執筆 |
+| 05-029 | Web Push | A | [個別初稿](entries/01-network.md) |
 | 05-030 | Push API | C | 未執筆 |
 | 05-031 | WebSub | C | 未執筆 |
 | 05-032 | WebSocketのOrigin検証 | C | 未執筆 |
@@ -379,8 +379,8 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 08-003 | レンダラープロセス | B | 未執筆 |
 | 08-004 | ネットワークプロセス | B | 未執筆 |
 | 08-005 | GPUプロセス | B | 未執筆 |
-| 08-006 | DOM | A | 未執筆 |
-| 08-007 | CSSOM | A | 未執筆 |
+| 08-006 | DOM | A | [個別初稿](entries/02-browser.md) |
+| 08-007 | CSSOM | A | [個別初稿](entries/02-browser.md) |
 | 08-008 | レンダリングツリー | B | 未執筆 |
 | 08-009 | クリティカルレンダリングパス | B | 未執筆 |
 | 08-010 | Style Recalculation | B | 未執筆 |
@@ -392,9 +392,9 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 08-016 | リペイント | B | 未執筆 |
 | 08-017 | レイヤー昇格 | B | 未執筆 |
 | 08-018 | Layout Thrashing | B | 未執筆 |
-| 08-019 | イベントループ | A | 未執筆 |
+| 08-019 | イベントループ | A | [個別初稿](entries/02-browser.md) |
 | 08-020 | タスク | B | 未執筆 |
-| 08-021 | マイクロタスク | A | 未執筆 |
+| 08-021 | マイクロタスク | A | [個別初稿](entries/02-browser.md) |
 | 08-022 | レンダリング機会 | B | 未執筆 |
 | 08-023 | requestAnimationFrame | B | 未執筆 |
 | 08-024 | requestIdleCallback | B | 未執筆 |
@@ -550,7 +550,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 11-023 | Navigation Timing | B | 未執筆 |
 | 11-024 | Web Worker | B | 未執筆 |
 | 11-025 | Shared Worker | B | 未執筆 |
-| 11-026 | Service Worker | A | 未執筆 |
+| 11-026 | Service Worker | A | [個別初稿](entries/02-browser.md) |
 | 11-027 | BroadcastChannel | B | 未執筆 |
 | 11-028 | MessageChannel | B | 未執筆 |
 | 11-029 | postMessage | B | 未執筆 |
@@ -591,8 +591,8 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 12-001 | Cookie | A | 未執筆 |
-| 12-002 | LocalStorage | A | 未執筆 |
+| 12-001 | Cookie | A | [個別初稿](entries/02-browser.md) |
+| 12-002 | LocalStorage | A | [個別初稿](entries/02-browser.md) |
 | 12-003 | SessionStorage | B | 未執筆 |
 | 12-004 | IndexedDB | B | 未執筆 |
 | 12-005 | Cache API | B | 未執筆 |
@@ -615,10 +615,10 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 13-001 | SSR | A | 未執筆 |
-| 13-002 | SSG | A | 未執筆 |
-| 13-003 | ISR | A | 未執筆 |
-| 13-004 | ハイドレーション | A | 未執筆 |
+| 13-001 | SSR | A | [個別初稿](entries/02-browser.md) |
+| 13-002 | SSG | A | [個別初稿](entries/02-browser.md) |
+| 13-003 | ISR | A | [個別初稿](entries/02-browser.md) |
+| 13-004 | ハイドレーション | A | [個別初稿](entries/02-browser.md) |
 | 13-005 | Hydration Mismatch | B | 未執筆 |
 | 13-006 | Streaming SSR | B | 未執筆 |
 | 13-007 | Partial Hydration | B | 未執筆 |
@@ -748,16 +748,16 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 |---|---|---|---|
 | 17-001 | オリジン | B | 未執筆 |
 | 17-002 | サイト | B | 未執筆 |
-| 17-003 | Same-Origin Policy | A | 未執筆 |
-| 17-004 | CORS | A | 未執筆 |
-| 17-005 | Preflight Request | A | 未執筆 |
+| 17-003 | Same-Origin Policy | A | [個別初稿](entries/03-security.md) |
+| 17-004 | CORS | A | [個別初稿](entries/03-security.md) |
+| 17-005 | Preflight Request | A | [個別初稿](entries/03-security.md) |
 | 17-006 | Access-Control-Allow-Origin | B | 未執筆 |
 | 17-007 | Access-Control-Allow-Credentials | B | 未執筆 |
 | 17-008 | Access-Control-Allow-Methods | B | 未執筆 |
 | 17-009 | Access-Control-Allow-Headers | B | 未執筆 |
 | 17-010 | Access-Control-Expose-Headers | B | 未執筆 |
 | 17-011 | Access-Control-Max-Age | B | 未執筆 |
-| 17-012 | CSP | A | 未執筆 |
+| 17-012 | CSP | A | [個別初稿](entries/03-security.md) |
 | 17-013 | CSP Nonce | B | 未執筆 |
 | 17-014 | CSP Hash | B | 未執筆 |
 | 17-015 | strict-dynamic | B | 未執筆 |
@@ -795,9 +795,9 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 18-001 | HttpOnly | A | 未執筆 |
-| 18-002 | Secure | A | 未執筆 |
-| 18-003 | SameSite | A | 未執筆 |
+| 18-001 | HttpOnly | A | [個別初稿](entries/03-security.md) |
+| 18-002 | Secure | A | [個別初稿](entries/03-security.md) |
+| 18-003 | SameSite | A | [個別初稿](entries/03-security.md) |
 | 18-004 | Domain属性 | B | 未執筆 |
 | 18-005 | Path属性 | B | 未執筆 |
 | 18-006 | Expires | B | 未執筆 |
@@ -829,7 +829,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 19-003 | Reflected XSS | B | 未執筆 |
 | 19-004 | DOM-based XSS | B | 未執筆 |
 | 19-005 | CSRF | F | 未執筆 |
-| 19-006 | SSRF | A | 未執筆 |
+| 19-006 | SSRF | A | [個別初稿](entries/03-security.md) |
 | 19-007 | SQL Injection | F | 未執筆 |
 | 19-008 | Command Injection | B | 未執筆 |
 | 19-009 | NoSQL Injection | B | 未執筆 |
@@ -934,15 +934,15 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 21-001 | Authentication | B | 未執筆 |
 | 21-002 | セッション認証 | B | 未執筆 |
 | 21-003 | Bearer Token | B | 未執筆 |
-| 21-004 | OAuth 2.0 | A | 未執筆 |
-| 21-005 | OIDC | A | 未執筆 |
-| 21-006 | PKCE | A | 未執筆 |
+| 21-004 | OAuth 2.0 | A | [個別初稿](entries/03-security.md) |
+| 21-005 | OIDC | A | [個別初稿](entries/03-security.md) |
+| 21-006 | PKCE | A | [個別初稿](entries/03-security.md) |
 | 21-007 | SSO | B | 未執筆 |
 | 21-008 | SAML | B | 未執筆 |
 | 21-009 | アクセストークン | B | 未執筆 |
 | 21-010 | リフレッシュトークン | B | 未執筆 |
 | 21-011 | ID Token | B | 未執筆 |
-| 21-012 | JWT | A | 未執筆 |
+| 21-012 | JWT | A | [個別初稿](entries/03-security.md) |
 | 21-013 | JWS | B | 未執筆 |
 | 21-014 | JWE | B | 未執筆 |
 | 21-015 | JWK | B | 未執筆 |
@@ -965,7 +965,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 21-032 | HOTP | B | 未執筆 |
 | 21-033 | WebAuthn | C | 未執筆 |
 | 21-034 | FIDO2 | C | 未執筆 |
-| 21-035 | パスキー | A | 未執筆 |
+| 21-035 | パスキー | A | [個別初稿](entries/03-security.md) |
 | 21-036 | Attestation | C | 未執筆 |
 | 21-037 | Authenticator | C | 未執筆 |
 | 21-038 | Recovery Code | C | 未執筆 |
@@ -1087,12 +1087,12 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 25-001 | Nginx | A | 未執筆 |
-| 25-002 | Apache | A | 未執筆 |
-| 25-003 | PHP-FPM | A | 未執筆 |
+| 25-001 | Nginx | A | [個別初稿](entries/04-backend.md) |
+| 25-002 | Apache | A | [個別初稿](entries/04-backend.md) |
+| 25-003 | PHP-FPM | A | [個別初稿](entries/04-backend.md) |
 | 25-004 | CGI | B | 未執筆 |
 | 25-005 | FastCGI | B | 未執筆 |
-| 25-006 | リバースプロキシ | A | 未執筆 |
+| 25-006 | リバースプロキシ | A | [個別初稿](entries/04-backend.md) |
 | 25-007 | フォワードプロキシ | B | 未執筆 |
 | 25-008 | イベント駆動 | B | 未執筆 |
 | 25-009 | MPM | B | 未執筆 |
@@ -1129,10 +1129,10 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 26-001 | REST | A | 未執筆 |
-| 26-002 | GraphQL | A | 未執筆 |
-| 26-003 | gRPC | A | 未執筆 |
-| 26-004 | Webhook | A | 未執筆 |
+| 26-001 | REST | A | [個別初稿](entries/04-backend.md) |
+| 26-002 | GraphQL | A | [個別初稿](entries/04-backend.md) |
+| 26-003 | gRPC | A | [個別初稿](entries/04-backend.md) |
+| 26-004 | Webhook | A | [個別初稿](entries/04-backend.md) |
 | 26-005 | OpenAPI | B | 未執筆 |
 | 26-006 | BFF | B | 未執筆 |
 | 26-007 | カーソルページネーション | B | 未執筆 |
@@ -1182,9 +1182,9 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 27-001 | ジョブキュー | A | 未執筆 |
+| 27-001 | ジョブキュー | A | [個別初稿](entries/04-backend.md) |
 | 27-002 | メッセージキュー | B | 未執筆 |
-| 27-003 | 冪等性 | A | 未執筆 |
+| 27-003 | 冪等性 | A | [個別初稿](entries/04-backend.md) |
 | 27-004 | バックプレッシャー | B | 未執筆 |
 | 27-005 | デッドレターキュー | B | 未執筆 |
 | 27-006 | Pub/Sub | B | 未執筆 |
@@ -1302,9 +1302,9 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 31-001 | N+1問題 | A | 未執筆 |
-| 31-002 | コネクションプール | A | 未執筆 |
-| 31-003 | 実行計画 | A | 未執筆 |
+| 31-001 | N+1問題 | A | [個別初稿](entries/05-data-infra-observability.md) |
+| 31-002 | コネクションプール | A | [個別初稿](entries/05-data-infra-observability.md) |
+| 31-003 | 実行計画 | A | [個別初稿](entries/05-data-infra-observability.md) |
 | 31-004 | 複合インデックス | B | 未執筆 |
 | 31-005 | カバリングインデックス | B | 未執筆 |
 | 31-006 | B+Tree | B | 未執筆 |
@@ -1374,7 +1374,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 33-001 | MVCC | A | 未執筆 |
+| 33-001 | MVCC | A | [個別初稿](entries/05-data-infra-observability.md) |
 | 33-002 | WAL | B | 未執筆 |
 | 33-003 | Binlog | B | 未執筆 |
 | 33-004 | VACUUM | B | 未執筆 |
@@ -1420,8 +1420,8 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 34-001 | ETag | A | 未執筆 |
-| 34-002 | Cache-Control | A | 未執筆 |
+| 34-001 | ETag | A | [個別初稿](entries/05-data-infra-observability.md) |
+| 34-002 | Cache-Control | A | [個別初稿](entries/05-data-infra-observability.md) |
 | 34-003 | 304 Not Modified | B | 未執筆 |
 | 34-004 | If-None-Match | B | 未執筆 |
 | 34-005 | Last-Modified | B | 未執筆 |
@@ -1429,8 +1429,8 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 34-007 | If-Match | B | 未執筆 |
 | 34-008 | Age | B | 未執筆 |
 | 34-009 | Expiresヘッダー | B | 未執筆 |
-| 34-010 | CDN | A | 未執筆 |
-| 34-011 | Redis | A | 未執筆 |
+| 34-010 | CDN | A | [個別初稿](entries/05-data-infra-observability.md) |
+| 34-011 | Redis | A | [個別初稿](entries/05-data-infra-observability.md) |
 | 34-012 | キャッシュ無効化 | B | 未執筆 |
 | 34-013 | Cache Aside | B | 未執筆 |
 | 34-014 | キャッシュスタンピード | B | 未執筆 |
@@ -1820,7 +1820,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 45-001 | コンテナ | A | 未執筆 |
+| 45-001 | コンテナ | A | [個別初稿](entries/05-data-infra-observability.md) |
 | 45-002 | 仮想マシン | B | 未執筆 |
 | 45-003 | Namespace | B | 未執筆 |
 | 45-004 | cgroups | B | 未執筆 |
@@ -2187,10 +2187,10 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 54-001 | オブザーバビリティ | B | 未執筆 |
 | 54-002 | MELT | B | 未執筆 |
 | 54-003 | APM | B | 未執筆 |
-| 54-004 | 分散トレーシング | A | 未執筆 |
-| 54-005 | OpenTelemetry | A | 未執筆 |
-| 54-006 | SLI | A | 未執筆 |
-| 54-007 | SLO | A | 未執筆 |
+| 54-004 | 分散トレーシング | A | [個別初稿](entries/05-data-infra-observability.md) |
+| 54-005 | OpenTelemetry | A | [個別初稿](entries/05-data-infra-observability.md) |
+| 54-006 | SLI | A | [個別初稿](entries/05-data-infra-observability.md) |
+| 54-007 | SLO | A | [個別初稿](entries/05-data-infra-observability.md) |
 | 54-008 | SLA | B | 未執筆 |
 | 54-009 | Trace ID | B | 未執筆 |
 | 54-010 | Span | B | 未執筆 |
@@ -2254,9 +2254,9 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 |---|---|---|---|
 | 55-001 | Core Web Vitals | B | 未執筆 |
 | 55-002 | TTFB | B | 未執筆 |
-| 55-003 | LCP | A | 未執筆 |
-| 55-004 | INP | A | 未執筆 |
-| 55-005 | CLS | A | 未執筆 |
+| 55-003 | LCP | A | [個別初稿](entries/06-practical-web.md) |
+| 55-004 | INP | A | [個別初稿](entries/06-practical-web.md) |
+| 55-005 | CLS | A | [個別初稿](entries/06-practical-web.md) |
 | 55-006 | Critical CSS | B | 未執筆 |
 | 55-007 | Resource Hints | B | 未執筆 |
 | 55-008 | Preload | B | 未執筆 |
@@ -2302,7 +2302,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
 | 56-001 | オブジェクトストレージ | B | 未執筆 |
-| 56-002 | 署名付きURL | A | 未執筆 |
+| 56-002 | 署名付きURL | A | [個別初稿](entries/06-practical-web.md) |
 | 56-003 | マルチパートアップロード | B | 未執筆 |
 | 56-004 | ストリーミング | B | 未執筆 |
 | 56-005 | Content-Disposition | B | 未執筆 |
@@ -2344,9 +2344,9 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
 | 57-001 | SMTP | F | 未執筆 |
-| 57-002 | SPF | A | 未執筆 |
-| 57-003 | DKIM | A | 未執筆 |
-| 57-004 | DMARC | A | 未執筆 |
+| 57-002 | SPF | A | [個別初稿](entries/06-practical-web.md) |
+| 57-003 | DKIM | A | [個別初稿](entries/06-practical-web.md) |
+| 57-004 | DMARC | A | [個別初稿](entries/06-practical-web.md) |
 | 57-005 | バウンス | B | 未執筆 |
 | 57-006 | サプレッションリスト | B | 未執筆 |
 | 57-007 | メールエンベロープ | B | 未執筆 |
@@ -2378,7 +2378,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
 | 58-001 | ARIA | B | 未執筆 |
-| 58-002 | アクセシビリティツリー | A | 未執筆 |
+| 58-002 | アクセシビリティツリー | A | [個別初稿](entries/06-practical-web.md) |
 | 58-003 | フォーカストラップ | B | 未執筆 |
 | 58-004 | WCAG | B | 未執筆 |
 | 58-005 | Accessible Name | B | 未執筆 |
@@ -2456,7 +2456,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 60-004 | Surrogate Pair | B | 未執筆 |
 | 60-005 | Grapheme Cluster | B | 未執筆 |
 | 60-006 | ICU | B | 未執筆 |
-| 60-007 | タイムゾーン | A | 未執筆 |
+| 60-007 | タイムゾーン | A | [個別初稿](entries/06-practical-web.md) |
 | 60-008 | DST | B | 未執筆 |
 | 60-009 | ISO 8601 | B | 未執筆 |
 | 60-010 | Unix Timestamp | B | 未執筆 |
@@ -2573,7 +2573,7 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
 | 64-001 | AI Agent | B | 未執筆 |
-| 64-002 | MCP | A | 未執筆 |
+| 64-002 | MCP | A | [個別初稿](entries/06-practical-web.md) |
 | 64-003 | Tool Calling | B | 未執筆 |
 | 64-004 | Structured Outputs | B | 未執筆 |
 | 64-005 | Prompt Injection | B | 未執筆 |
