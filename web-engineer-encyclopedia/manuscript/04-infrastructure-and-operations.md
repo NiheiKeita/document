@@ -4,6 +4,8 @@
 
 ## 42 OS・Linux
 
+[具体例と個別用語を読む](../entries/42.md#基礎から順に理解する)
+
 **中心用語：** ファイルディスクリプタ、システムコール、I/O多重化、epoll
 
 ### 仕組み
@@ -31,6 +33,8 @@ P --> E
 
 ## 43 ネットワークインフラ
 
+[具体例と個別用語を読む](../entries/43.md#基礎から順に理解する)
+
 **中心用語：** VPC、サブネット、NAT Gateway、Security Group
 
 ### 仕組み
@@ -55,6 +59,8 @@ N --> O[外部API]
 - https://docs.aws.amazon.com/vpc/latest/userguide/what-is-amazon-vpc.html
 
 ## 44 負荷分散
+
+[具体例と個別用語を読む](../entries/44.md#基礎から順に理解する)
 
 **中心用語：** L4・L7ロードバランサー、Sticky Session、Connection Draining
 
@@ -81,6 +87,8 @@ H[ヘルスチェック] --> L
 
 ## 45 コンテナ
 
+[具体例と個別用語を読む](../entries/45.md#基礎から順に理解する)
+
 **中心用語：** Namespace、cgroups、イメージレイヤー、マルチステージビルド
 
 ### 仕組み
@@ -106,6 +114,8 @@ A --> V[永続Volume]
 - https://docs.kernel.org/admin-guide/cgroup-v2.html
 
 ## 46 Kubernetes
+
+[具体例と個別用語を読む](../entries/46.md#基礎から順に理解する)
 
 **中心用語：** Pod、Deployment、Service、Ingress、Probe
 
@@ -135,6 +145,8 @@ ReadinessとLivenessの失敗条件を同じにする必要はない。外部DB�
 
 ## 47 クラウド
 
+[具体例と個別用語を読む](../entries/47.md#基礎から順に理解する)
+
 **中心用語：** サーバーレス、コールドスタート、IAM、IaC、FinOps
 
 ### 仕組み
@@ -161,6 +173,8 @@ M --> C
 
 ## 48 可用性
 
+[具体例と個別用語を読む](../entries/48.md#基礎から順に理解する)
+
 **中心用語：** SPOF、RTO、RPO、マルチAZ、ディザスタリカバリ
 
 ### 仕組み
@@ -186,6 +200,8 @@ F --> C
 
 ## 49 Git
 
+[具体例と個別用語を読む](../entries/49.md#基礎から順に理解する)
+
 **中心用語：** Rebase、Cherry-pick、Reflog、Bisect、Worktree
 
 ### 仕組み
@@ -210,6 +226,8 @@ C -.->|変更を適用し直す| D
 - https://git-scm.com/docs/git-bisect
 
 ## 50 ビルド・パッケージ管理
+
+[具体例と個別用語を読む](../entries/50.md#基礎から順に理解する)
 
 **中心用語：** Transpile、Bundle、Tree Shaking、Source Map、Lockfile
 
@@ -237,6 +255,8 @@ Polyfillは不足する実行時機能の補完であり、構文変換とは別
 
 ## 51 CI/CD・デプロイ
 
+[具体例と個別用語を読む](../entries/51.md#基礎から順に理解する)
+
 **中心用語：** Blue-Green、カナリア、ローリング更新、Feature Flag
 
 ### 仕組み
@@ -244,7 +264,7 @@ Polyfillは不足する実行時機能の補完であり、構文変換とは別
 CIは変更を頻繁に統合し自動検証する取り組み。Continuous Deliveryは変更をリリース可能な状態に保つ考え方で、Continuous Deploymentでは自動で本番へ反映する運用も含まれる。Blue-Greenは新旧環境の切替、カナリアは小さな割合などで新バージョンを検証しながら拡大、ローリング更新は実行単位を順に更新する方式。Feature Flagは機能公開をデプロイから分離できる。
 
 ```mermaid
-flowchart LR
+flowchart TD
 C[コミット] --> T[テスト]
 T --> A[不変な成果物]
 A --> V[少量の本番トラフィック]
@@ -262,6 +282,8 @@ D -->|異常| R[停止・切り戻し]
 - https://sre.google/workbook/canarying-releases/
 
 ## 52 テスト
+
+[具体例と個別用語を読む](../entries/52.md#基礎から順に理解する)
 
 **中心用語：** テストピラミッド、Contract Testing、Test Double、Flaky Test
 
@@ -289,6 +311,8 @@ Q -.-> U
 
 ## 53 品質管理
 
+[具体例と個別用語を読む](../entries/53.md#基礎から順に理解する)
+
 **中心用語：** 静的解析、コードスメル、凝集度・結合度、品質ゲート
 
 ### 仕組み
@@ -296,7 +320,7 @@ Q -.-> U
 静的解析はプログラムを実行せずに構造や規則違反などを分析する。Lintはコードの問題や規則違反を検出し、Formatterは表記の統一を支援する。コードスメルは設計上の問題の兆候であり、必ずしも欠陥ではない。循環的複雑度やカバレッジは品質を考えるための指標だが、単独で品質を表さない。
 
 ```mermaid
-flowchart LR
+flowchart TD
 C[コード変更] --> L[Lintと静的解析]
 L --> T[自動テスト]
 T --> R[人によるレビュー]
@@ -314,6 +338,8 @@ G -->|不足| C
 - https://docs.sonarsource.com/sonarqube-server/user-guide/code-metrics/metrics-definition
 
 ## 54 監視・オブザーバビリティ
+
+[具体例と個別用語を読む](../entries/54.md#基礎から順に理解する)
 
 **中心用語：** MELT、APM、分散トレーシング、OpenTelemetry、SLI・SLO
 
