@@ -746,50 +746,50 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 17-001 | オリジン | B | 未執筆 |
-| 17-002 | サイト | B | 未執筆 |
+| 17-001 | オリジン | B | [個別初稿](entries/23-browser-security.md) |
+| 17-002 | サイト | B | [個別初稿](entries/23-browser-security.md) |
 | 17-003 | Same-Origin Policy | A | [個別初稿](entries/03-security.md) |
 | 17-004 | CORS | A | [個別初稿](entries/03-security.md) |
 | 17-005 | Preflight Request | A | [個別初稿](entries/03-security.md) |
-| 17-006 | Access-Control-Allow-Origin | B | 未執筆 |
-| 17-007 | Access-Control-Allow-Credentials | B | 未執筆 |
-| 17-008 | Access-Control-Allow-Methods | B | 未執筆 |
-| 17-009 | Access-Control-Allow-Headers | B | 未執筆 |
-| 17-010 | Access-Control-Expose-Headers | B | 未執筆 |
-| 17-011 | Access-Control-Max-Age | B | 未執筆 |
+| 17-006 | Access-Control-Allow-Origin | B | [個別初稿](entries/23-browser-security.md) |
+| 17-007 | Access-Control-Allow-Credentials | B | [個別初稿](entries/23-browser-security.md) |
+| 17-008 | Access-Control-Allow-Methods | B | [個別初稿](entries/23-browser-security.md) |
+| 17-009 | Access-Control-Allow-Headers | B | [個別初稿](entries/23-browser-security.md) |
+| 17-010 | Access-Control-Expose-Headers | B | [個別初稿](entries/23-browser-security.md) |
+| 17-011 | Access-Control-Max-Age | B | [個別初稿](entries/23-browser-security.md) |
 | 17-012 | CSP | A | [個別初稿](entries/03-security.md) |
-| 17-013 | CSP Nonce | B | 未執筆 |
-| 17-014 | CSP Hash | B | 未執筆 |
-| 17-015 | strict-dynamic | B | 未執筆 |
-| 17-016 | CSP Report-Only | B | 未執筆 |
-| 17-017 | SRI | B | 未執筆 |
-| 17-018 | CORP | B | 未執筆 |
-| 17-019 | COOP | B | 未執筆 |
-| 17-020 | COEP | B | 未執筆 |
-| 17-021 | Cross-Origin Isolation | B | 未執筆 |
-| 17-022 | Permissions Policy | B | 未執筆 |
-| 17-023 | Referrer Policy | B | 未執筆 |
-| 17-024 | Trusted Types | B | 未執筆 |
-| 17-025 | Mixed Content | B | 未執筆 |
-| 17-026 | iframe Sandbox | C | 未執筆 |
-| 17-027 | HSTS | C | 未執筆 |
-| 17-028 | X-Content-Type-Options | C | 未執筆 |
-| 17-029 | X-Frame-Options | C | 未執筆 |
-| 17-030 | Fetch Metadata | C | 未執筆 |
-| 17-031 | Sec-Fetch-Site | C | 未執筆 |
-| 17-032 | Secure Context | C | 未執筆 |
-| 17-033 | ブラウザの権限モデル | C | 未執筆 |
-| 17-034 | CORS Simple Request | C | 未執筆 |
-| 17-035 | CORS Safelisted Request Header | C | 未執筆 |
-| 17-036 | CORS Preflight Cache | C | 未執筆 |
-| 17-037 | CORSとcredentialsの関係 | C | 未執筆 |
-| 17-038 | Originヘッダー | C | 未執筆 |
-| 17-039 | Refererヘッダー | C | 未執筆 |
-| 17-040 | Opaque Response | C | 未執筆 |
-| 17-041 | CSP frame-ancestors | C | 未執筆 |
-| 17-042 | CSP connect-src | C | 未執筆 |
-| 17-043 | CSP object-src | C | 未執筆 |
-| 17-044 | Cross-Origin Resource Sharingと認可の違い | C | 未執筆 |
+| 17-013 | CSP Nonce | B | [個別初稿](entries/23-browser-security.md) |
+| 17-014 | CSP Hash | B | [個別初稿](entries/23-browser-security.md) |
+| 17-015 | strict-dynamic | B | [個別初稿](entries/23-browser-security.md) |
+| 17-016 | CSP Report-Only | B | [個別初稿](entries/23-browser-security.md) |
+| 17-017 | SRI | B | [個別初稿](entries/23-browser-security.md) |
+| 17-018 | CORP | B | [個別初稿](entries/23-browser-security.md) |
+| 17-019 | COOP | B | [個別初稿](entries/23-browser-security.md) |
+| 17-020 | COEP | B | [個別初稿](entries/23-browser-security.md) |
+| 17-021 | Cross-Origin Isolation | B | [個別初稿](entries/23-browser-security.md) |
+| 17-022 | Permissions Policy | B | [個別初稿](entries/23-browser-security.md) |
+| 17-023 | Referrer Policy | B | [個別初稿](entries/23-browser-security.md) |
+| 17-024 | Trusted Types | B | [個別初稿](entries/23-browser-security.md) |
+| 17-025 | Mixed Content | B | [個別初稿](entries/23-browser-security.md) |
+| 17-026 | iframe Sandbox | C | [個別初稿](entries/23-browser-security.md) |
+| 17-027 | HSTS | C | [個別初稿](entries/23-browser-security.md) |
+| 17-028 | X-Content-Type-Options | C | [個別初稿](entries/23-browser-security.md) |
+| 17-029 | X-Frame-Options | C | [個別初稿](entries/23-browser-security.md) |
+| 17-030 | Fetch Metadata | C | [個別初稿](entries/23-browser-security.md) |
+| 17-031 | Sec-Fetch-Site | C | [個別初稿](entries/23-browser-security.md) |
+| 17-032 | Secure Context | C | [個別初稿](entries/23-browser-security.md) |
+| 17-033 | ブラウザの権限モデル | C | [個別初稿](entries/23-browser-security.md) |
+| 17-034 | CORS Simple Request | C | [個別初稿](entries/23-browser-security.md) |
+| 17-035 | CORS Safelisted Request Header | C | [個別初稿](entries/23-browser-security.md) |
+| 17-036 | CORS Preflight Cache | C | [個別初稿](entries/23-browser-security.md) |
+| 17-037 | CORSとcredentialsの関係 | C | [個別初稿](entries/23-browser-security.md) |
+| 17-038 | Originヘッダー | C | [個別初稿](entries/23-browser-security.md) |
+| 17-039 | Refererヘッダー | C | [個別初稿](entries/23-browser-security.md) |
+| 17-040 | Opaque Response | C | [個別初稿](entries/23-browser-security.md) |
+| 17-041 | CSP frame-ancestors | C | [個別初稿](entries/23-browser-security.md) |
+| 17-042 | CSP connect-src | C | [個別初稿](entries/23-browser-security.md) |
+| 17-043 | CSP object-src | C | [個別初稿](entries/23-browser-security.md) |
+| 17-044 | Cross-Origin Resource Sharingと認可の違い | C | [個別初稿](entries/23-browser-security.md) |
 
 ## 18 Cookie・セッション
 
@@ -798,290 +798,290 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 18-001 | HttpOnly | A | [個別初稿](entries/03-security.md) |
 | 18-002 | Secure | A | [個別初稿](entries/03-security.md) |
 | 18-003 | SameSite | A | [個別初稿](entries/03-security.md) |
-| 18-004 | Domain属性 | B | 未執筆 |
-| 18-005 | Path属性 | B | 未執筆 |
-| 18-006 | Expires | B | 未執筆 |
-| 18-007 | Max-Age | B | 未執筆 |
-| 18-008 | First-Party Cookie | B | 未執筆 |
-| 18-009 | Third-Party Cookie | B | 未執筆 |
-| 18-010 | Partitioned Cookie | B | 未執筆 |
-| 18-011 | CHIPS | B | 未執筆 |
-| 18-012 | Host-only Cookie | B | 未執筆 |
-| 18-013 | Cookie Prefix | B | 未執筆 |
-| 18-014 | セッションID | B | 未執筆 |
-| 18-015 | セッションローテーション | C | 未執筆 |
-| 18-016 | セッションストア | C | 未執筆 |
-| 18-017 | セッション有効期限 | C | 未執筆 |
-| 18-018 | CSRFトークン | C | 未執筆 |
-| 18-019 | Double Submit Cookie | C | 未執筆 |
-| 18-020 | Cookieの送信条件 | C | 未執筆 |
-| 18-021 | SameSite LaxとStrictとNone | C | 未執筆 |
-| 18-022 | Cookieの__Host-接頭辞 | C | 未執筆 |
-| 18-023 | セッションの失効 | C | 未執筆 |
-| 18-024 | セッションのアイドルタイムアウト | C | 未執筆 |
+| 18-004 | Domain属性 | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-005 | Path属性 | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-006 | Expires | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-007 | Max-Age | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-008 | First-Party Cookie | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-009 | Third-Party Cookie | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-010 | Partitioned Cookie | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-011 | CHIPS | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-012 | Host-only Cookie | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-013 | Cookie Prefix | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-014 | セッションID | B | [個別初稿](entries/24-cookie-session.md) |
+| 18-015 | セッションローテーション | C | [個別初稿](entries/24-cookie-session.md) |
+| 18-016 | セッションストア | C | [個別初稿](entries/24-cookie-session.md) |
+| 18-017 | セッション有効期限 | C | [個別初稿](entries/24-cookie-session.md) |
+| 18-018 | CSRFトークン | C | [個別初稿](entries/24-cookie-session.md) |
+| 18-019 | Double Submit Cookie | C | [個別初稿](entries/24-cookie-session.md) |
+| 18-020 | Cookieの送信条件 | C | [個別初稿](entries/24-cookie-session.md) |
+| 18-021 | SameSite LaxとStrictとNone | C | [個別初稿](entries/24-cookie-session.md) |
+| 18-022 | Cookieの__Host-接頭辞 | C | [個別初稿](entries/24-cookie-session.md) |
+| 18-023 | セッションの失効 | C | [個別初稿](entries/24-cookie-session.md) |
+| 18-024 | セッションのアイドルタイムアウト | C | [個別初稿](entries/24-cookie-session.md) |
 
 ## 19 Webへの攻撃
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 19-001 | XSS | F | 未執筆 |
-| 19-002 | Stored XSS | B | 未執筆 |
-| 19-003 | Reflected XSS | B | 未執筆 |
-| 19-004 | DOM-based XSS | B | 未執筆 |
-| 19-005 | CSRF | F | 未執筆 |
+| 19-001 | XSS | F | [個別初稿](entries/25-web-threats.md) |
+| 19-002 | Stored XSS | B | [個別初稿](entries/25-web-threats.md) |
+| 19-003 | Reflected XSS | B | [個別初稿](entries/25-web-threats.md) |
+| 19-004 | DOM-based XSS | B | [個別初稿](entries/25-web-threats.md) |
+| 19-005 | CSRF | F | [個別初稿](entries/25-web-threats.md) |
 | 19-006 | SSRF | A | [個別初稿](entries/03-security.md) |
-| 19-007 | SQL Injection | F | 未執筆 |
-| 19-008 | Command Injection | B | 未執筆 |
-| 19-009 | NoSQL Injection | B | 未執筆 |
-| 19-010 | SSTI | B | 未執筆 |
-| 19-011 | Clickjacking | B | 未執筆 |
-| 19-012 | Path Traversal | B | 未執筆 |
-| 19-013 | Open Redirect | B | 未執筆 |
-| 19-014 | Session Hijacking | B | 未執筆 |
-| 19-015 | Session Fixation | B | 未執筆 |
-| 19-016 | HTTP Request Smuggling | B | 未執筆 |
-| 19-017 | HTTP Response Splitting | B | 未執筆 |
-| 19-018 | Prototype Pollution | B | 未執筆 |
-| 19-019 | ReDoS | B | 未執筆 |
-| 19-020 | IDOR | B | 未執筆 |
-| 19-021 | BOLA | B | 未執筆 |
-| 19-022 | BFLA | B | 未執筆 |
-| 19-023 | BOPLA | B | 未執筆 |
-| 19-024 | Mass Assignment | B | 未執筆 |
-| 19-025 | Race Condition | B | 未執筆 |
-| 19-026 | Replay Attack | B | 未執筆 |
-| 19-027 | DNS Rebinding | B | 未執筆 |
-| 19-028 | Web Cache Poisoning | B | 未執筆 |
-| 19-029 | Web Cache Deception | B | 未執筆 |
-| 19-030 | Credential Stuffing | B | 未執筆 |
-| 19-031 | Brute Force | B | 未執筆 |
-| 19-032 | Password Spraying | B | 未執筆 |
-| 19-033 | XXE | C | 未執筆 |
-| 19-034 | Insecure Deserialization | C | 未執筆 |
-| 19-035 | Host Header Injection | C | 未執筆 |
-| 19-036 | CRLF Injection | C | 未執筆 |
-| 19-037 | LDAP Injection | C | 未執筆 |
-| 19-038 | Server-Side Prototype Pollution | C | 未執筆 |
-| 19-039 | Subdomain Takeover | C | 未執筆 |
-| 19-040 | DOM Clobbering | C | 未執筆 |
-| 19-041 | XS-Leaks | C | 未執筆 |
-| 19-042 | Reverse Tabnabbing | C | 未執筆 |
-| 19-043 | Click Fraud | C | 未執筆 |
-| 19-044 | Resource Exhaustion | C | 未執筆 |
-| 19-045 | DoS | F | 未執筆 |
-| 19-046 | DDoS | F | 未執筆 |
-| 19-047 | Zip Bomb | C | 未執筆 |
-| 19-048 | TOCTOU | C | 未執筆 |
-| 19-049 | HTTP Parameter Pollution | C | 未執筆 |
-| 19-050 | Broken Authentication | C | 未執筆 |
-| 19-051 | Broken Access Control | C | 未執筆 |
-| 19-052 | Unrestricted Resource Consumption | C | 未執筆 |
-| 19-053 | Unsafe Consumption of APIs | C | 未執筆 |
-| 19-054 | Business Logic Abuse | C | 未執筆 |
-| 19-055 | WebSocket Hijacking | C | 未執筆 |
-| 19-056 | OAuth Mix-up Attack | C | 未執筆 |
-| 19-057 | JWT Algorithm Confusion | C | 未執筆 |
-| 19-058 | Insecure Direct Object Referenceと認可 | C | 未執筆 |
+| 19-007 | SQL Injection | F | [個別初稿](entries/25-web-threats.md) |
+| 19-008 | Command Injection | B | [個別初稿](entries/25-web-threats.md) |
+| 19-009 | NoSQL Injection | B | [個別初稿](entries/25-web-threats.md) |
+| 19-010 | SSTI | B | [個別初稿](entries/25-web-threats.md) |
+| 19-011 | Clickjacking | B | [個別初稿](entries/25-web-threats.md) |
+| 19-012 | Path Traversal | B | [個別初稿](entries/25-web-threats.md) |
+| 19-013 | Open Redirect | B | [個別初稿](entries/25-web-threats.md) |
+| 19-014 | Session Hijacking | B | [個別初稿](entries/25-web-threats.md) |
+| 19-015 | Session Fixation | B | [個別初稿](entries/25-web-threats.md) |
+| 19-016 | HTTP Request Smuggling | B | [個別初稿](entries/25-web-threats.md) |
+| 19-017 | HTTP Response Splitting | B | [個別初稿](entries/25-web-threats.md) |
+| 19-018 | Prototype Pollution | B | [個別初稿](entries/25-web-threats.md) |
+| 19-019 | ReDoS | B | [個別初稿](entries/25-web-threats.md) |
+| 19-020 | IDOR | B | [個別初稿](entries/25-web-threats.md) |
+| 19-021 | BOLA | B | [個別初稿](entries/25-web-threats.md) |
+| 19-022 | BFLA | B | [個別初稿](entries/25-web-threats.md) |
+| 19-023 | BOPLA | B | [個別初稿](entries/25-web-threats.md) |
+| 19-024 | Mass Assignment | B | [個別初稿](entries/25-web-threats.md) |
+| 19-025 | Race Condition | B | [個別初稿](entries/25-web-threats.md) |
+| 19-026 | Replay Attack | B | [個別初稿](entries/25-web-threats.md) |
+| 19-027 | DNS Rebinding | B | [個別初稿](entries/25-web-threats.md) |
+| 19-028 | Web Cache Poisoning | B | [個別初稿](entries/25-web-threats.md) |
+| 19-029 | Web Cache Deception | B | [個別初稿](entries/25-web-threats.md) |
+| 19-030 | Credential Stuffing | B | [個別初稿](entries/25-web-threats.md) |
+| 19-031 | Brute Force | B | [個別初稿](entries/25-web-threats.md) |
+| 19-032 | Password Spraying | B | [個別初稿](entries/25-web-threats.md) |
+| 19-033 | XXE | C | [個別初稿](entries/25-web-threats.md) |
+| 19-034 | Insecure Deserialization | C | [個別初稿](entries/25-web-threats.md) |
+| 19-035 | Host Header Injection | C | [個別初稿](entries/25-web-threats.md) |
+| 19-036 | CRLF Injection | C | [個別初稿](entries/25-web-threats.md) |
+| 19-037 | LDAP Injection | C | [個別初稿](entries/25-web-threats.md) |
+| 19-038 | Server-Side Prototype Pollution | C | [個別初稿](entries/25-web-threats.md) |
+| 19-039 | Subdomain Takeover | C | [個別初稿](entries/25-web-threats.md) |
+| 19-040 | DOM Clobbering | C | [個別初稿](entries/25-web-threats.md) |
+| 19-041 | XS-Leaks | C | [個別初稿](entries/25-web-threats.md) |
+| 19-042 | Reverse Tabnabbing | C | [個別初稿](entries/25-web-threats.md) |
+| 19-043 | Click Fraud | C | [個別初稿](entries/25-web-threats.md) |
+| 19-044 | Resource Exhaustion | C | [個別初稿](entries/25-web-threats.md) |
+| 19-045 | DoS | F | [個別初稿](entries/25-web-threats.md) |
+| 19-046 | DDoS | F | [個別初稿](entries/25-web-threats.md) |
+| 19-047 | Zip Bomb | C | [個別初稿](entries/25-web-threats.md) |
+| 19-048 | TOCTOU | C | [個別初稿](entries/25-web-threats.md) |
+| 19-049 | HTTP Parameter Pollution | C | [個別初稿](entries/25-web-threats.md) |
+| 19-050 | Broken Authentication | C | [個別初稿](entries/25-web-threats.md) |
+| 19-051 | Broken Access Control | C | [個別初稿](entries/25-web-threats.md) |
+| 19-052 | Unrestricted Resource Consumption | C | [個別初稿](entries/25-web-threats.md) |
+| 19-053 | Unsafe Consumption of APIs | C | [個別初稿](entries/25-web-threats.md) |
+| 19-054 | Business Logic Abuse | C | [個別初稿](entries/25-web-threats.md) |
+| 19-055 | WebSocket Hijacking | C | [個別初稿](entries/25-web-threats.md) |
+| 19-056 | OAuth Mix-up Attack | C | [個別初稿](entries/25-web-threats.md) |
+| 19-057 | JWT Algorithm Confusion | C | [個別初稿](entries/25-web-threats.md) |
+| 19-058 | Insecure Direct Object Referenceと認可 | C | [個別初稿](entries/25-web-threats.md) |
 
 ## 20 セキュリティ対策
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 20-001 | サニタイズ | B | 未執筆 |
-| 20-002 | コンテキスト別エスケープ | B | 未執筆 |
-| 20-003 | バリデーション | B | 未執筆 |
-| 20-004 | プリペアドステートメント | B | 未執筆 |
-| 20-005 | パラメータ化クエリ | B | 未執筆 |
-| 20-006 | Allowlist | B | 未執筆 |
-| 20-007 | Denylist | B | 未執筆 |
-| 20-008 | WAF | B | 未執筆 |
-| 20-009 | レートリミット | B | 未執筆 |
-| 20-010 | CAPTCHA | B | 未執筆 |
-| 20-011 | Bot Detection | B | 未執筆 |
-| 20-012 | Least Privilege | B | 未執筆 |
-| 20-013 | Defense in Depth | B | 未執筆 |
-| 20-014 | Zero Trust | B | 未執筆 |
-| 20-015 | Threat Modeling | B | 未執筆 |
-| 20-016 | STRIDE | B | 未執筆 |
-| 20-017 | Secrets Management | B | 未執筆 |
-| 20-018 | Key Rotation | B | 未執筆 |
-| 20-019 | Security Headers | B | 未執筆 |
-| 20-020 | セキュアなファイルアップロード | B | 未執筆 |
-| 20-021 | ファイル形式検証 | B | 未執筆 |
-| 20-022 | コンテンツスニッフィング対策 | B | 未執筆 |
-| 20-023 | エラーメッセージの情報漏えい対策 | C | 未執筆 |
-| 20-024 | 監査ログ | C | 未執筆 |
-| 20-025 | 機密データのログ除外 | C | 未執筆 |
-| 20-026 | テナント境界の認可 | C | 未執筆 |
-| 20-027 | Secure by Default | C | 未執筆 |
-| 20-028 | Fail Secure | C | 未執筆 |
-| 20-029 | セキュアなリダイレクト | C | 未執筆 |
-| 20-030 | 送信先URL検証 | C | 未執筆 |
-| 20-031 | 出力コンテキスト別エンコーディング | C | 未執筆 |
-| 20-032 | 外部URLの送信先制限 | C | 未執筆 |
-| 20-033 | ログの改ざん対策 | C | 未執筆 |
-| 20-034 | 秘密情報の失効 | C | 未執筆 |
-| 20-035 | セキュアな初期設定 | C | 未執筆 |
-| 20-036 | 依存ライブラリの信頼境界 | C | 未執筆 |
-| 20-037 | 認可のデフォルト拒否 | C | 未執筆 |
-| 20-038 | アップロードの隔離 | C | 未執筆 |
-| 20-039 | 安全な一時ファイル | C | 未執筆 |
+| 20-001 | サニタイズ | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-002 | コンテキスト別エスケープ | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-003 | バリデーション | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-004 | プリペアドステートメント | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-005 | パラメータ化クエリ | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-006 | Allowlist | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-007 | Denylist | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-008 | WAF | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-009 | レートリミット | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-010 | CAPTCHA | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-011 | Bot Detection | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-012 | Least Privilege | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-013 | Defense in Depth | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-014 | Zero Trust | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-015 | Threat Modeling | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-016 | STRIDE | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-017 | Secrets Management | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-018 | Key Rotation | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-019 | Security Headers | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-020 | セキュアなファイルアップロード | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-021 | ファイル形式検証 | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-022 | コンテンツスニッフィング対策 | B | [個別初稿](entries/26-security-defenses.md) |
+| 20-023 | エラーメッセージの情報漏えい対策 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-024 | 監査ログ | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-025 | 機密データのログ除外 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-026 | テナント境界の認可 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-027 | Secure by Default | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-028 | Fail Secure | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-029 | セキュアなリダイレクト | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-030 | 送信先URL検証 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-031 | 出力コンテキスト別エンコーディング | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-032 | 外部URLの送信先制限 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-033 | ログの改ざん対策 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-034 | 秘密情報の失効 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-035 | セキュアな初期設定 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-036 | 依存ライブラリの信頼境界 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-037 | 認可のデフォルト拒否 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-038 | アップロードの隔離 | C | [個別初稿](entries/26-security-defenses.md) |
+| 20-039 | 安全な一時ファイル | C | [個別初稿](entries/26-security-defenses.md) |
 
 ## 21 認証・認可
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 21-001 | Authentication | B | 未執筆 |
-| 21-002 | セッション認証 | B | 未執筆 |
-| 21-003 | Bearer Token | B | 未執筆 |
+| 21-001 | Authentication | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-002 | セッション認証 | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-003 | Bearer Token | B | [個別初稿](entries/27-authentication-authorization.md) |
 | 21-004 | OAuth 2.0 | A | [個別初稿](entries/03-security.md) |
 | 21-005 | OIDC | A | [個別初稿](entries/03-security.md) |
 | 21-006 | PKCE | A | [個別初稿](entries/03-security.md) |
-| 21-007 | SSO | B | 未執筆 |
-| 21-008 | SAML | B | 未執筆 |
-| 21-009 | アクセストークン | B | 未執筆 |
-| 21-010 | リフレッシュトークン | B | 未執筆 |
-| 21-011 | ID Token | B | 未執筆 |
+| 21-007 | SSO | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-008 | SAML | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-009 | アクセストークン | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-010 | リフレッシュトークン | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-011 | ID Token | B | [個別初稿](entries/27-authentication-authorization.md) |
 | 21-012 | JWT | A | [個別初稿](entries/03-security.md) |
-| 21-013 | JWS | B | 未執筆 |
-| 21-014 | JWE | B | 未執筆 |
-| 21-015 | JWK | B | 未執筆 |
-| 21-016 | JWKS | B | 未執筆 |
-| 21-017 | 認可コードフロー | B | 未執筆 |
-| 21-018 | Client Credentials | B | 未執筆 |
-| 21-019 | Device Authorization Grant | B | 未執筆 |
-| 21-020 | Refresh Token Rotation | B | 未執筆 |
-| 21-021 | Token Revocation | B | 未執筆 |
-| 21-022 | Token Introspection | B | 未執筆 |
-| 21-023 | Scope | B | 未執筆 |
-| 21-024 | Audience | B | 未執筆 |
-| 21-025 | Issuer | B | 未執筆 |
-| 21-026 | Nonce | B | 未執筆 |
-| 21-027 | State | B | 未執筆 |
-| 21-028 | DPoP | B | 未執筆 |
-| 21-029 | OAuth Token Exchange | B | 未執筆 |
-| 21-030 | MFA | B | 未執筆 |
-| 21-031 | TOTP | B | 未執筆 |
-| 21-032 | HOTP | B | 未執筆 |
-| 21-033 | WebAuthn | C | 未執筆 |
-| 21-034 | FIDO2 | C | 未執筆 |
+| 21-013 | JWS | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-014 | JWE | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-015 | JWK | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-016 | JWKS | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-017 | 認可コードフロー | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-018 | Client Credentials | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-019 | Device Authorization Grant | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-020 | Refresh Token Rotation | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-021 | Token Revocation | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-022 | Token Introspection | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-023 | Scope | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-024 | Audience | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-025 | Issuer | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-026 | Nonce | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-027 | State | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-028 | DPoP | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-029 | OAuth Token Exchange | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-030 | MFA | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-031 | TOTP | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-032 | HOTP | B | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-033 | WebAuthn | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-034 | FIDO2 | C | [個別初稿](entries/27-authentication-authorization.md) |
 | 21-035 | パスキー | A | [個別初稿](entries/03-security.md) |
-| 21-036 | Attestation | C | 未執筆 |
-| 21-037 | Authenticator | C | 未執筆 |
-| 21-038 | Recovery Code | C | 未執筆 |
-| 21-039 | Account Recovery | C | 未執筆 |
-| 21-040 | RBAC | C | 未執筆 |
-| 21-041 | ABAC | C | 未執筆 |
-| 21-042 | ReBAC | C | 未執筆 |
-| 21-043 | ACL | C | 未執筆 |
-| 21-044 | ポリシーベース認可 | C | 未執筆 |
-| 21-045 | SCIM | C | 未執筆 |
-| 21-046 | フェデレーション | C | 未執筆 |
-| 21-047 | Identity Provider | C | 未執筆 |
-| 21-048 | Relying Party | C | 未執筆 |
-| 21-049 | 認証プロキシ | C | 未執筆 |
-| 21-050 | OAuth Authorization Server Metadata | C | 未執筆 |
-| 21-051 | OpenID Discovery | C | 未執筆 |
-| 21-052 | Pairwise Subject Identifier | C | 未執筆 |
-| 21-053 | Step-up Authentication | C | 未執筆 |
-| 21-054 | Passkey同期 | C | 未執筆 |
-| 21-055 | 認可のリソース単位チェック | C | 未執筆 |
-| 21-056 | Refresh Token Reuse Detection | C | 未執筆 |
-| 21-057 | OAuth 2.0 Security BCP | C | 未執筆 |
+| 21-036 | Attestation | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-037 | Authenticator | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-038 | Recovery Code | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-039 | Account Recovery | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-040 | RBAC | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-041 | ABAC | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-042 | ReBAC | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-043 | ACL | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-044 | ポリシーベース認可 | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-045 | SCIM | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-046 | フェデレーション | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-047 | Identity Provider | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-048 | Relying Party | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-049 | 認証プロキシ | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-050 | OAuth Authorization Server Metadata | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-051 | OpenID Discovery | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-052 | Pairwise Subject Identifier | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-053 | Step-up Authentication | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-054 | Passkey同期 | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-055 | 認可のリソース単位チェック | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-056 | Refresh Token Reuse Detection | C | [個別初稿](entries/27-authentication-authorization.md) |
+| 21-057 | OAuth 2.0 Security BCP | C | [個別初稿](entries/27-authentication-authorization.md) |
 
 ## 22 暗号化
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 22-001 | Salt | B | 未執筆 |
-| 22-002 | Pepper | B | 未執筆 |
-| 22-003 | bcrypt | B | 未執筆 |
-| 22-004 | Argon2id | B | 未執筆 |
-| 22-005 | scrypt | B | 未執筆 |
-| 22-006 | PBKDF2 | B | 未執筆 |
-| 22-007 | HMAC | B | 未執筆 |
-| 22-008 | AEAD | B | 未執筆 |
-| 22-009 | AES-GCM | B | 未執筆 |
-| 22-010 | ChaCha20-Poly1305 | B | 未執筆 |
-| 22-011 | Nonce再利用 | B | 未執筆 |
-| 22-012 | 鍵導出関数 | B | 未執筆 |
-| 22-013 | HKDF | B | 未執筆 |
-| 22-014 | デジタル署名 | F | 未執筆 |
-| 22-015 | 公開鍵暗号 | F | 未執筆 |
-| 22-016 | 共通鍵暗号 | F | 未執筆 |
-| 22-017 | E2EE | B | 未執筆 |
-| 22-018 | Envelope Encryption | B | 未執筆 |
-| 22-019 | 暗号化 at rest | C | 未執筆 |
-| 22-020 | 暗号化 in transit | C | 未執筆 |
-| 22-021 | 鍵管理 | C | 未執筆 |
-| 22-022 | KMS | C | 未執筆 |
-| 22-023 | HSM | C | 未執筆 |
-| 22-024 | 定数時間比較 | C | 未執筆 |
-| 22-025 | CSPRNG | C | 未執筆 |
-| 22-026 | 暗号アジリティ | C | 未執筆 |
-| 22-027 | ソルトとパスワードハッシュの違い | C | 未執筆 |
-| 22-028 | 鍵のライフサイクル | C | 未執筆 |
-| 22-029 | 暗号鍵の分離 | C | 未執筆 |
-| 22-030 | 鍵の失効 | C | 未執筆 |
-| 22-031 | デジタル署名とMACの違い | C | 未執筆 |
+| 22-001 | Salt | B | [個別初稿](entries/28-cryptography.md) |
+| 22-002 | Pepper | B | [個別初稿](entries/28-cryptography.md) |
+| 22-003 | bcrypt | B | [個別初稿](entries/28-cryptography.md) |
+| 22-004 | Argon2id | B | [個別初稿](entries/28-cryptography.md) |
+| 22-005 | scrypt | B | [個別初稿](entries/28-cryptography.md) |
+| 22-006 | PBKDF2 | B | [個別初稿](entries/28-cryptography.md) |
+| 22-007 | HMAC | B | [個別初稿](entries/28-cryptography.md) |
+| 22-008 | AEAD | B | [個別初稿](entries/28-cryptography.md) |
+| 22-009 | AES-GCM | B | [個別初稿](entries/28-cryptography.md) |
+| 22-010 | ChaCha20-Poly1305 | B | [個別初稿](entries/28-cryptography.md) |
+| 22-011 | Nonce再利用 | B | [個別初稿](entries/28-cryptography.md) |
+| 22-012 | 鍵導出関数 | B | [個別初稿](entries/28-cryptography.md) |
+| 22-013 | HKDF | B | [個別初稿](entries/28-cryptography.md) |
+| 22-014 | デジタル署名 | F | [個別初稿](entries/28-cryptography.md) |
+| 22-015 | 公開鍵暗号 | F | [個別初稿](entries/28-cryptography.md) |
+| 22-016 | 共通鍵暗号 | F | [個別初稿](entries/28-cryptography.md) |
+| 22-017 | E2EE | B | [個別初稿](entries/28-cryptography.md) |
+| 22-018 | Envelope Encryption | B | [個別初稿](entries/28-cryptography.md) |
+| 22-019 | 暗号化 at rest | C | [個別初稿](entries/28-cryptography.md) |
+| 22-020 | 暗号化 in transit | C | [個別初稿](entries/28-cryptography.md) |
+| 22-021 | 鍵管理 | C | [個別初稿](entries/28-cryptography.md) |
+| 22-022 | KMS | C | [個別初稿](entries/28-cryptography.md) |
+| 22-023 | HSM | C | [個別初稿](entries/28-cryptography.md) |
+| 22-024 | 定数時間比較 | C | [個別初稿](entries/28-cryptography.md) |
+| 22-025 | CSPRNG | C | [個別初稿](entries/28-cryptography.md) |
+| 22-026 | 暗号アジリティ | C | [個別初稿](entries/28-cryptography.md) |
+| 22-027 | ソルトとパスワードハッシュの違い | C | [個別初稿](entries/28-cryptography.md) |
+| 22-028 | 鍵のライフサイクル | C | [個別初稿](entries/28-cryptography.md) |
+| 22-029 | 暗号鍵の分離 | C | [個別初稿](entries/28-cryptography.md) |
+| 22-030 | 鍵の失効 | C | [個別初稿](entries/28-cryptography.md) |
+| 22-031 | デジタル署名とMACの違い | C | [個別初稿](entries/28-cryptography.md) |
 
 ## 23 セキュリティ検査・運用
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 23-001 | OWASP Top 10 | B | 未執筆 |
-| 23-002 | OWASP API Security Top 10 | B | 未執筆 |
-| 23-003 | OWASP ASVS | B | 未執筆 |
-| 23-004 | CWE | B | 未執筆 |
-| 23-005 | CVE | B | 未執筆 |
-| 23-006 | CVSS | B | 未執筆 |
-| 23-007 | EPSS | B | 未執筆 |
-| 23-008 | SAST | B | 未執筆 |
-| 23-009 | DAST | B | 未執筆 |
-| 23-010 | IAST | B | 未執筆 |
-| 23-011 | SCA | B | 未執筆 |
-| 23-012 | SBOM | B | 未執筆 |
-| 23-013 | ペネトレーションテスト | B | 未執筆 |
-| 23-014 | Fuzzing | B | 未執筆 |
-| 23-015 | Secret Scanning | B | 未執筆 |
-| 23-016 | Responsible Disclosure | B | 未執筆 |
-| 23-017 | 脆弱性管理 | C | 未執筆 |
-| 23-018 | パッチ管理 | C | 未執筆 |
-| 23-019 | セキュリティインシデント対応 | C | 未執筆 |
-| 23-020 | バグバウンティ | C | 未執筆 |
-| 23-021 | セキュリティテスト | C | 未執筆 |
-| 23-022 | 侵害指標 | C | 未執筆 |
-| 23-023 | 脅威インテリジェンス | C | 未執筆 |
-| 23-024 | OWASP Cheat Sheet Series | C | 未執筆 |
-| 23-025 | OWASP SAMM | C | 未執筆 |
-| 23-026 | 脆弱性のトリアージ | C | 未執筆 |
-| 23-027 | セキュリティ回帰テスト | C | 未執筆 |
-| 23-028 | セキュリティ要件の追跡 | C | 未執筆 |
+| 23-001 | OWASP Top 10 | B | [個別初稿](entries/29-security-operations.md) |
+| 23-002 | OWASP API Security Top 10 | B | [個別初稿](entries/29-security-operations.md) |
+| 23-003 | OWASP ASVS | B | [個別初稿](entries/29-security-operations.md) |
+| 23-004 | CWE | B | [個別初稿](entries/29-security-operations.md) |
+| 23-005 | CVE | B | [個別初稿](entries/29-security-operations.md) |
+| 23-006 | CVSS | B | [個別初稿](entries/29-security-operations.md) |
+| 23-007 | EPSS | B | [個別初稿](entries/29-security-operations.md) |
+| 23-008 | SAST | B | [個別初稿](entries/29-security-operations.md) |
+| 23-009 | DAST | B | [個別初稿](entries/29-security-operations.md) |
+| 23-010 | IAST | B | [個別初稿](entries/29-security-operations.md) |
+| 23-011 | SCA | B | [個別初稿](entries/29-security-operations.md) |
+| 23-012 | SBOM | B | [個別初稿](entries/29-security-operations.md) |
+| 23-013 | ペネトレーションテスト | B | [個別初稿](entries/29-security-operations.md) |
+| 23-014 | Fuzzing | B | [個別初稿](entries/29-security-operations.md) |
+| 23-015 | Secret Scanning | B | [個別初稿](entries/29-security-operations.md) |
+| 23-016 | Responsible Disclosure | B | [個別初稿](entries/29-security-operations.md) |
+| 23-017 | 脆弱性管理 | C | [個別初稿](entries/29-security-operations.md) |
+| 23-018 | パッチ管理 | C | [個別初稿](entries/29-security-operations.md) |
+| 23-019 | セキュリティインシデント対応 | C | [個別初稿](entries/29-security-operations.md) |
+| 23-020 | バグバウンティ | C | [個別初稿](entries/29-security-operations.md) |
+| 23-021 | セキュリティテスト | C | [個別初稿](entries/29-security-operations.md) |
+| 23-022 | 侵害指標 | C | [個別初稿](entries/29-security-operations.md) |
+| 23-023 | 脅威インテリジェンス | C | [個別初稿](entries/29-security-operations.md) |
+| 23-024 | OWASP Cheat Sheet Series | C | [個別初稿](entries/29-security-operations.md) |
+| 23-025 | OWASP SAMM | C | [個別初稿](entries/29-security-operations.md) |
+| 23-026 | 脆弱性のトリアージ | C | [個別初稿](entries/29-security-operations.md) |
+| 23-027 | セキュリティ回帰テスト | C | [個別初稿](entries/29-security-operations.md) |
+| 23-028 | セキュリティ要件の追跡 | C | [個別初稿](entries/29-security-operations.md) |
 
 ## 24 プライバシー
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 24-001 | Cookie Consent | B | 未執筆 |
-| 24-002 | Storage Partitioningと追跡防止 | B | 未執筆 |
-| 24-003 | Fingerprinting | B | 未執筆 |
-| 24-004 | ITP | B | 未執筆 |
-| 24-005 | ETP | B | 未執筆 |
-| 24-006 | 個人情報マスキング | B | 未執筆 |
-| 24-007 | 匿名化 | B | 未執筆 |
-| 24-008 | 仮名化 | B | 未執筆 |
-| 24-009 | データ最小化 | B | 未執筆 |
-| 24-010 | データ保持期間 | B | 未執筆 |
-| 24-011 | データ削除 | B | 未執筆 |
-| 24-012 | 同意管理 | C | 未執筆 |
-| 24-013 | PII | C | 未執筆 |
-| 24-014 | データレジデンシー | C | 未執筆 |
-| 24-015 | Global Privacy Control | C | 未執筆 |
-| 24-016 | 同意の撤回 | C | 未執筆 |
-| 24-017 | 追跡目的の識別子 | C | 未執筆 |
-| 24-018 | データ削除の伝播 | C | 未執筆 |
-| 24-019 | ログの匿名化 | C | 未執筆 |
-| 24-020 | Privacy by Design | C | 未執筆 |
+| 24-001 | Cookie Consent | B | [個別初稿](entries/30-privacy.md) |
+| 24-002 | Storage Partitioningと追跡防止 | B | [個別初稿](entries/30-privacy.md) |
+| 24-003 | Fingerprinting | B | [個別初稿](entries/30-privacy.md) |
+| 24-004 | ITP | B | [個別初稿](entries/30-privacy.md) |
+| 24-005 | ETP | B | [個別初稿](entries/30-privacy.md) |
+| 24-006 | 個人情報マスキング | B | [個別初稿](entries/30-privacy.md) |
+| 24-007 | 匿名化 | B | [個別初稿](entries/30-privacy.md) |
+| 24-008 | 仮名化 | B | [個別初稿](entries/30-privacy.md) |
+| 24-009 | データ最小化 | B | [個別初稿](entries/30-privacy.md) |
+| 24-010 | データ保持期間 | B | [個別初稿](entries/30-privacy.md) |
+| 24-011 | データ削除 | B | [個別初稿](entries/30-privacy.md) |
+| 24-012 | 同意管理 | C | [個別初稿](entries/30-privacy.md) |
+| 24-013 | PII | C | [個別初稿](entries/30-privacy.md) |
+| 24-014 | データレジデンシー | C | [個別初稿](entries/30-privacy.md) |
+| 24-015 | Global Privacy Control | C | [個別初稿](entries/30-privacy.md) |
+| 24-016 | 同意の撤回 | C | [個別初稿](entries/30-privacy.md) |
+| 24-017 | 追跡目的の識別子 | C | [個別初稿](entries/30-privacy.md) |
+| 24-018 | データ削除の伝播 | C | [個別初稿](entries/30-privacy.md) |
+| 24-019 | ログの匿名化 | C | [個別初稿](entries/30-privacy.md) |
+| 24-020 | Privacy by Design | C | [個別初稿](entries/30-privacy.md) |
 
 ## 25 Webサーバー
 
@@ -1090,40 +1090,40 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 25-001 | Nginx | A | [個別初稿](entries/04-backend.md) |
 | 25-002 | Apache | A | [個別初稿](entries/04-backend.md) |
 | 25-003 | PHP-FPM | A | [個別初稿](entries/04-backend.md) |
-| 25-004 | CGI | B | 未執筆 |
-| 25-005 | FastCGI | B | 未執筆 |
+| 25-004 | CGI | B | [個別初稿](entries/31-web-server.md) |
+| 25-005 | FastCGI | B | [個別初稿](entries/31-web-server.md) |
 | 25-006 | リバースプロキシ | A | [個別初稿](entries/04-backend.md) |
-| 25-007 | フォワードプロキシ | B | 未執筆 |
-| 25-008 | イベント駆動 | B | 未執筆 |
-| 25-009 | MPM | B | 未執筆 |
-| 25-010 | prefork | B | 未執筆 |
-| 25-011 | worker | B | 未執筆 |
-| 25-012 | event MPM | B | 未執筆 |
-| 25-013 | epoll | B | 未執筆 |
-| 25-014 | kqueue | B | 未執筆 |
-| 25-015 | ワーカープロセス | B | 未執筆 |
-| 25-016 | Unixドメインソケット | B | 未執筆 |
-| 25-017 | バーチャルホスト | B | 未執筆 |
-| 25-018 | ソケットアクティベーション | B | 未執筆 |
-| 25-019 | バッファリング | B | 未執筆 |
-| 25-020 | ワーカー再起動 | B | 未執筆 |
-| 25-021 | Upstream | B | 未執筆 |
-| 25-022 | リクエストボディ制限 | C | 未執筆 |
-| 25-023 | タイムアウト設定 | C | 未執筆 |
-| 25-024 | Keepalive Pool | C | 未執筆 |
-| 25-025 | PHP-FPMプロセス管理 | C | 未執筆 |
-| 25-026 | 静的ファイル配信 | C | 未執筆 |
-| 25-027 | アクセスログ | C | 未執筆 |
-| 25-028 | エラーログ | C | 未執筆 |
-| 25-029 | FastCGIパラメータ | C | 未執筆 |
-| 25-030 | Nginx locationマッチング | C | 未執筆 |
-| 25-031 | Apache .htaccess | C | 未執筆 |
-| 25-032 | PHP-FPM listen queue | C | 未執筆 |
-| 25-033 | PHP-FPM max_children | C | 未執筆 |
-| 25-034 | UnixソケットとTCPソケットの使い分け | C | 未執筆 |
-| 25-035 | Reverse Proxy Timeout | C | 未執筆 |
-| 25-036 | 静的ファイルと動的レスポンス | C | 未執筆 |
-| 25-037 | Sendfile | C | 未執筆 |
+| 25-007 | フォワードプロキシ | B | [個別初稿](entries/31-web-server.md) |
+| 25-008 | イベント駆動 | B | [個別初稿](entries/31-web-server.md) |
+| 25-009 | MPM | B | [個別初稿](entries/31-web-server.md) |
+| 25-010 | prefork | B | [個別初稿](entries/31-web-server.md) |
+| 25-011 | worker | B | [個別初稿](entries/31-web-server.md) |
+| 25-012 | event MPM | B | [個別初稿](entries/31-web-server.md) |
+| 25-013 | epoll | B | [個別初稿](entries/31-web-server.md) |
+| 25-014 | kqueue | B | [個別初稿](entries/31-web-server.md) |
+| 25-015 | ワーカープロセス | B | [個別初稿](entries/31-web-server.md) |
+| 25-016 | Unixドメインソケット | B | [個別初稿](entries/31-web-server.md) |
+| 25-017 | バーチャルホスト | B | [個別初稿](entries/31-web-server.md) |
+| 25-018 | ソケットアクティベーション | B | [個別初稿](entries/31-web-server.md) |
+| 25-019 | バッファリング | B | [個別初稿](entries/31-web-server.md) |
+| 25-020 | ワーカー再起動 | B | [個別初稿](entries/31-web-server.md) |
+| 25-021 | Upstream | B | [個別初稿](entries/31-web-server.md) |
+| 25-022 | リクエストボディ制限 | C | [個別初稿](entries/31-web-server.md) |
+| 25-023 | タイムアウト設定 | C | [個別初稿](entries/31-web-server.md) |
+| 25-024 | Keepalive Pool | C | [個別初稿](entries/31-web-server.md) |
+| 25-025 | PHP-FPMプロセス管理 | C | [個別初稿](entries/31-web-server.md) |
+| 25-026 | 静的ファイル配信 | C | [個別初稿](entries/31-web-server.md) |
+| 25-027 | アクセスログ | C | [個別初稿](entries/31-web-server.md) |
+| 25-028 | エラーログ | C | [個別初稿](entries/31-web-server.md) |
+| 25-029 | FastCGIパラメータ | C | [個別初稿](entries/31-web-server.md) |
+| 25-030 | Nginx locationマッチング | C | [個別初稿](entries/31-web-server.md) |
+| 25-031 | Apache .htaccess | C | [個別初稿](entries/31-web-server.md) |
+| 25-032 | PHP-FPM listen queue | C | [個別初稿](entries/31-web-server.md) |
+| 25-033 | PHP-FPM max_children | C | [個別初稿](entries/31-web-server.md) |
+| 25-034 | UnixソケットとTCPソケットの使い分け | C | [個別初稿](entries/31-web-server.md) |
+| 25-035 | Reverse Proxy Timeout | C | [個別初稿](entries/31-web-server.md) |
+| 25-036 | 静的ファイルと動的レスポンス | C | [個別初稿](entries/31-web-server.md) |
+| 25-037 | Sendfile | C | [個別初稿](entries/31-web-server.md) |
 
 ## 26 API
 
@@ -1133,50 +1133,50 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 26-002 | GraphQL | A | [個別初稿](entries/04-backend.md) |
 | 26-003 | gRPC | A | [個別初稿](entries/04-backend.md) |
 | 26-004 | Webhook | A | [個別初稿](entries/04-backend.md) |
-| 26-005 | OpenAPI | B | 未執筆 |
-| 26-006 | BFF | B | 未執筆 |
-| 26-007 | カーソルページネーション | B | 未執筆 |
-| 26-008 | Offset Pagination | B | 未執筆 |
-| 26-009 | Idempotency Key | B | 未執筆 |
-| 26-010 | JSON-RPC | B | 未執筆 |
-| 26-011 | tRPC | B | 未執筆 |
-| 26-012 | API Gateway | B | 未執筆 |
-| 26-013 | APIバージョニング | B | 未執筆 |
-| 26-014 | Protocol Buffers | B | 未執筆 |
-| 26-015 | API Rate Limit | B | 未執筆 |
-| 26-016 | N+1リクエスト | B | 未執筆 |
-| 26-017 | API Composition | B | 未執筆 |
-| 26-018 | Problem Details | B | 未執筆 |
-| 26-019 | API Contract | B | 未執筆 |
-| 26-020 | GraphQL Resolver | B | 未執筆 |
-| 26-021 | DataLoader | B | 未執筆 |
-| 26-022 | GraphQL Federation | B | 未執筆 |
-| 26-023 | GraphQL Subscription | B | 未執筆 |
-| 26-024 | GraphQL Persisted Query | B | 未執筆 |
-| 26-025 | GraphQL Complexity Limit | B | 未執筆 |
-| 26-026 | gRPC Streaming | B | 未執筆 |
-| 26-027 | gRPC Deadline | B | 未執筆 |
-| 26-028 | Field Mask | C | 未執筆 |
-| 26-029 | API Deprecation | C | 未執筆 |
-| 26-030 | API Discovery | C | 未執筆 |
-| 26-031 | API Key | C | 未執筆 |
-| 26-032 | Webhook署名検証 | C | 未執筆 |
-| 26-033 | Webhook再送 | C | 未執筆 |
-| 26-034 | Webhook重複排除 | C | 未執筆 |
-| 26-035 | Web API設計のエラー形式 | C | 未執筆 |
-| 26-036 | Hypermedia | C | 未執筆 |
-| 26-037 | HATEOAS | C | 未執筆 |
-| 26-038 | APIの後方互換性 | C | 未執筆 |
-| 26-039 | API Sunset | C | 未執筆 |
-| 26-040 | GraphQL Nullability | C | 未執筆 |
-| 26-041 | GraphQL部分エラー | C | 未執筆 |
-| 26-042 | gRPC Status Code | C | 未執筆 |
-| 26-043 | gRPC Reflection | C | 未執筆 |
-| 26-044 | WebhookイベントID | C | 未執筆 |
-| 26-045 | Webhookの順序非保証 | C | 未執筆 |
-| 26-046 | Request ID | C | 未執筆 |
-| 26-047 | API利用量の制限 | C | 未執筆 |
-| 26-048 | APIの認可境界 | C | 未執筆 |
+| 26-005 | OpenAPI | B | [個別初稿](entries/32-api.md) |
+| 26-006 | BFF | B | [個別初稿](entries/32-api.md) |
+| 26-007 | カーソルページネーション | B | [個別初稿](entries/32-api.md) |
+| 26-008 | Offset Pagination | B | [個別初稿](entries/32-api.md) |
+| 26-009 | Idempotency Key | B | [個別初稿](entries/32-api.md) |
+| 26-010 | JSON-RPC | B | [個別初稿](entries/32-api.md) |
+| 26-011 | tRPC | B | [個別初稿](entries/32-api.md) |
+| 26-012 | API Gateway | B | [個別初稿](entries/32-api.md) |
+| 26-013 | APIバージョニング | B | [個別初稿](entries/32-api.md) |
+| 26-014 | Protocol Buffers | B | [個別初稿](entries/32-api.md) |
+| 26-015 | API Rate Limit | B | [個別初稿](entries/32-api.md) |
+| 26-016 | N+1リクエスト | B | [個別初稿](entries/32-api.md) |
+| 26-017 | API Composition | B | [個別初稿](entries/32-api.md) |
+| 26-018 | Problem Details | B | [個別初稿](entries/32-api.md) |
+| 26-019 | API Contract | B | [個別初稿](entries/32-api.md) |
+| 26-020 | GraphQL Resolver | B | [個別初稿](entries/32-api.md) |
+| 26-021 | DataLoader | B | [個別初稿](entries/32-api.md) |
+| 26-022 | GraphQL Federation | B | [個別初稿](entries/32-api.md) |
+| 26-023 | GraphQL Subscription | B | [個別初稿](entries/32-api.md) |
+| 26-024 | GraphQL Persisted Query | B | [個別初稿](entries/32-api.md) |
+| 26-025 | GraphQL Complexity Limit | B | [個別初稿](entries/32-api.md) |
+| 26-026 | gRPC Streaming | B | [個別初稿](entries/32-api.md) |
+| 26-027 | gRPC Deadline | B | [個別初稿](entries/32-api.md) |
+| 26-028 | Field Mask | C | [個別初稿](entries/32-api.md) |
+| 26-029 | API Deprecation | C | [個別初稿](entries/32-api.md) |
+| 26-030 | API Discovery | C | [個別初稿](entries/32-api.md) |
+| 26-031 | API Key | C | [個別初稿](entries/32-api.md) |
+| 26-032 | Webhook署名検証 | C | [個別初稿](entries/32-api.md) |
+| 26-033 | Webhook再送 | C | [個別初稿](entries/32-api.md) |
+| 26-034 | Webhook重複排除 | C | [個別初稿](entries/32-api.md) |
+| 26-035 | Web API設計のエラー形式 | C | [個別初稿](entries/32-api.md) |
+| 26-036 | Hypermedia | C | [個別初稿](entries/32-api.md) |
+| 26-037 | HATEOAS | C | [個別初稿](entries/32-api.md) |
+| 26-038 | APIの後方互換性 | C | [個別初稿](entries/32-api.md) |
+| 26-039 | API Sunset | C | [個別初稿](entries/32-api.md) |
+| 26-040 | GraphQL Nullability | C | [個別初稿](entries/32-api.md) |
+| 26-041 | GraphQL部分エラー | C | [個別初稿](entries/32-api.md) |
+| 26-042 | gRPC Status Code | C | [個別初稿](entries/32-api.md) |
+| 26-043 | gRPC Reflection | C | [個別初稿](entries/32-api.md) |
+| 26-044 | WebhookイベントID | C | [個別初稿](entries/32-api.md) |
+| 26-045 | Webhookの順序非保証 | C | [個別初稿](entries/32-api.md) |
+| 26-046 | Request ID | C | [個別初稿](entries/32-api.md) |
+| 26-047 | API利用量の制限 | C | [個別初稿](entries/32-api.md) |
+| 26-048 | APIの認可境界 | C | [個別初稿](entries/32-api.md) |
 
 ## 27 非同期処理
 
