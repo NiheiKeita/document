@@ -8,518 +8,518 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 01-001 | TCP | F | 未執筆 |
-| 01-002 | UDP | F | 未執筆 |
-| 01-003 | IP | F | 未執筆 |
-| 01-004 | IPv4 | F | 未執筆 |
-| 01-005 | IPv6 | F | 未執筆 |
-| 01-006 | ソケット | B | 未執筆 |
-| 01-007 | ポート | F | 未執筆 |
+| 01-001 | TCP | F | [個別初稿](entries/07-network-expanded.md) |
+| 01-002 | UDP | F | [個別初稿](entries/07-network-expanded.md) |
+| 01-003 | IP | F | [個別初稿](entries/07-network-expanded.md) |
+| 01-004 | IPv4 | F | [個別初稿](entries/07-network-expanded.md) |
+| 01-005 | IPv6 | F | [個別初稿](entries/07-network-expanded.md) |
+| 01-006 | ソケット | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-007 | ポート | F | [個別初稿](entries/07-network-expanded.md) |
 | 01-008 | 3ウェイハンドシェイク | A | [個別初稿](entries/01-network.md) |
-| 01-009 | 4ウェイ接続終了 | B | 未執筆 |
-| 01-010 | TCP状態遷移 | B | 未執筆 |
-| 01-011 | TIME_WAIT | B | 未執筆 |
-| 01-012 | CLOSE_WAIT | B | 未執筆 |
-| 01-013 | SYN backlog | B | 未執筆 |
-| 01-014 | accept queue | B | 未執筆 |
-| 01-015 | RTT | B | 未執筆 |
-| 01-016 | 帯域幅 | B | 未執筆 |
-| 01-017 | レイテンシ | B | 未執筆 |
-| 01-018 | ジッター | B | 未執筆 |
-| 01-019 | パケットロス | B | 未執筆 |
-| 01-020 | TCP再送 | B | 未執筆 |
-| 01-021 | 輻輳制御 | B | 未執筆 |
-| 01-022 | フロー制御 | B | 未執筆 |
-| 01-023 | TCP Window | B | 未執筆 |
-| 01-024 | Window Scaling | B | 未執筆 |
-| 01-025 | Slow Start | B | 未執筆 |
-| 01-026 | Fast Retransmit | B | 未執筆 |
-| 01-027 | SACK | B | 未執筆 |
-| 01-028 | Nagleアルゴリズム | B | 未執筆 |
-| 01-029 | Delayed ACK | B | 未執筆 |
-| 01-030 | TCP Keepalive | B | 未執筆 |
-| 01-031 | MTU | B | 未執筆 |
-| 01-032 | MSS | C | 未執筆 |
-| 01-033 | Path MTU Discovery | C | 未執筆 |
-| 01-034 | Head-of-Line Blocking | C | 未執筆 |
-| 01-035 | QUIC | C | 未執筆 |
-| 01-036 | UDPホールパンチング | C | 未執筆 |
-| 01-037 | NAT | F | 未執筆 |
-| 01-038 | NAT Traversal | C | 未執筆 |
-| 01-039 | ポートフォワーディング | C | 未執筆 |
-| 01-040 | パケットキャプチャ | C | 未執筆 |
-| 01-041 | Wireshark | C | 未執筆 |
-| 01-042 | tcpdump | C | 未執筆 |
-| 01-043 | traceroute | C | 未執筆 |
-| 01-044 | TCP Fast Open | C | 未執筆 |
-| 01-045 | SYN Cookies | C | 未執筆 |
-| 01-046 | TCP Reset | C | 未執筆 |
-| 01-047 | Half-close | C | 未執筆 |
-| 01-048 | Happy Eyeballs | C | 未執筆 |
-| 01-049 | ECN | C | 未執筆 |
-| 01-050 | QUIC Connection Migration | C | 未執筆 |
-| 01-051 | QUIC Connection ID | C | 未執筆 |
-| 01-052 | Socket Buffer | C | 未執筆 |
-| 01-053 | Ephemeral Port | C | 未執筆 |
-| 01-054 | Port Exhaustion | C | 未執筆 |
-| 01-055 | Connection Tracking | C | 未執筆 |
+| 01-009 | 4ウェイ接続終了 | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-010 | TCP状態遷移 | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-011 | TIME_WAIT | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-012 | CLOSE_WAIT | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-013 | SYN backlog | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-014 | accept queue | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-015 | RTT | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-016 | 帯域幅 | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-017 | レイテンシ | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-018 | ジッター | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-019 | パケットロス | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-020 | TCP再送 | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-021 | 輻輳制御 | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-022 | フロー制御 | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-023 | TCP Window | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-024 | Window Scaling | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-025 | Slow Start | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-026 | Fast Retransmit | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-027 | SACK | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-028 | Nagleアルゴリズム | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-029 | Delayed ACK | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-030 | TCP Keepalive | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-031 | MTU | B | [個別初稿](entries/07-network-expanded.md) |
+| 01-032 | MSS | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-033 | Path MTU Discovery | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-034 | Head-of-Line Blocking | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-035 | QUIC | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-036 | UDPホールパンチング | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-037 | NAT | F | [個別初稿](entries/07-network-expanded.md) |
+| 01-038 | NAT Traversal | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-039 | ポートフォワーディング | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-040 | パケットキャプチャ | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-041 | Wireshark | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-042 | tcpdump | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-043 | traceroute | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-044 | TCP Fast Open | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-045 | SYN Cookies | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-046 | TCP Reset | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-047 | Half-close | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-048 | Happy Eyeballs | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-049 | ECN | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-050 | QUIC Connection Migration | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-051 | QUIC Connection ID | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-052 | Socket Buffer | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-053 | Ephemeral Port | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-054 | Port Exhaustion | C | [個別初稿](entries/07-network-expanded.md) |
+| 01-055 | Connection Tracking | C | [個別初稿](entries/07-network-expanded.md) |
 
 ## 02 DNS
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
 | 02-001 | DNS名前解決 | A | [個別初稿](entries/01-network.md) |
-| 02-002 | スタブリゾルバ | B | 未執筆 |
-| 02-003 | 再帰リゾルバ | B | 未執筆 |
-| 02-004 | 権威DNS | B | 未執筆 |
-| 02-005 | ルートDNS | B | 未執筆 |
-| 02-006 | TLD | B | 未執筆 |
-| 02-007 | ゾーン | B | 未執筆 |
-| 02-008 | 委任 | B | 未執筆 |
-| 02-009 | グルーレコード | B | 未執筆 |
-| 02-010 | DNSキャッシュ | B | 未執筆 |
-| 02-011 | TTL | B | 未執筆 |
-| 02-012 | ネガティブキャッシュ | B | 未執筆 |
-| 02-013 | DNS伝播 | B | 未執筆 |
-| 02-014 | Aレコード | B | 未執筆 |
-| 02-015 | AAAAレコード | B | 未執筆 |
-| 02-016 | CNAMEレコード | B | 未執筆 |
-| 02-017 | MXレコード | B | 未執筆 |
-| 02-018 | TXTレコード | B | 未執筆 |
-| 02-019 | NSレコード | B | 未執筆 |
-| 02-020 | SOAレコード | B | 未執筆 |
-| 02-021 | PTRレコード | B | 未執筆 |
-| 02-022 | CAAレコード | B | 未執筆 |
-| 02-023 | SRVレコード | B | 未執筆 |
-| 02-024 | HTTPSレコード | B | 未執筆 |
-| 02-025 | SVCBレコード | C | 未執筆 |
-| 02-026 | ALIASレコード | C | 未執筆 |
-| 02-027 | CNAME flattening | C | 未執筆 |
-| 02-028 | DNSSEC | C | 未執筆 |
-| 02-029 | DNS over HTTPS | C | 未執筆 |
-| 02-030 | DNS over TLS | C | 未執筆 |
-| 02-031 | スプリットDNS | C | 未執筆 |
-| 02-032 | ラウンドロビンDNS | C | 未執筆 |
-| 02-033 | GeoDNS | C | 未執筆 |
-| 02-034 | EDNS | C | 未執筆 |
-| 02-035 | 逆引きDNS | C | 未執筆 |
-| 02-036 | DNSキャッシュポイズニング | C | 未執筆 |
-| 02-037 | DNSワイルドカード | C | 未執筆 |
-| 02-038 | IDNA | C | 未執筆 |
-| 02-039 | Punycode | C | 未執筆 |
-| 02-040 | NXDOMAIN | C | 未執筆 |
-| 02-041 | SERVFAIL | C | 未執筆 |
-| 02-042 | DNS QNAME Minimization | C | 未執筆 |
+| 02-002 | スタブリゾルバ | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-003 | 再帰リゾルバ | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-004 | 権威DNS | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-005 | ルートDNS | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-006 | TLD | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-007 | ゾーン | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-008 | 委任 | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-009 | グルーレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-010 | DNSキャッシュ | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-011 | TTL | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-012 | ネガティブキャッシュ | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-013 | DNS伝播 | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-014 | Aレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-015 | AAAAレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-016 | CNAMEレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-017 | MXレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-018 | TXTレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-019 | NSレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-020 | SOAレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-021 | PTRレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-022 | CAAレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-023 | SRVレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-024 | HTTPSレコード | B | [個別初稿](entries/08-dns-expanded.md) |
+| 02-025 | SVCBレコード | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-026 | ALIASレコード | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-027 | CNAME flattening | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-028 | DNSSEC | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-029 | DNS over HTTPS | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-030 | DNS over TLS | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-031 | スプリットDNS | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-032 | ラウンドロビンDNS | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-033 | GeoDNS | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-034 | EDNS | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-035 | 逆引きDNS | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-036 | DNSキャッシュポイズニング | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-037 | DNSワイルドカード | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-038 | IDNA | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-039 | Punycode | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-040 | NXDOMAIN | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-041 | SERVFAIL | C | [個別初稿](entries/08-dns-expanded.md) |
+| 02-042 | DNS QNAME Minimization | C | [個別初稿](entries/08-dns-expanded.md) |
 
 ## 03 HTTP
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 03-001 | HTTP/1.0 | B | 未執筆 |
+| 03-001 | HTTP/1.0 | B | [個別初稿](entries/09-http-expanded.md) |
 | 03-002 | HTTP/1.1 | A | [個別初稿](entries/01-network.md) |
 | 03-003 | HTTP/2 | A | [個別初稿](entries/01-network.md) |
 | 03-004 | HTTP/3 | A | [個別初稿](entries/01-network.md) |
-| 03-005 | リクエストターゲット | B | 未執筆 |
-| 03-006 | ステータスコード | F | 未執筆 |
-| 03-007 | HTTPメソッドの安全性 | B | 未執筆 |
-| 03-008 | HTTPメソッドの冪等性 | B | 未執筆 |
-| 03-009 | GET | B | 未執筆 |
-| 03-010 | POST | B | 未執筆 |
-| 03-011 | PUT | B | 未執筆 |
-| 03-012 | PATCH | B | 未執筆 |
-| 03-013 | DELETE | B | 未執筆 |
-| 03-014 | HEAD | B | 未執筆 |
-| 03-015 | OPTIONS | B | 未執筆 |
-| 03-016 | CONNECT | B | 未執筆 |
-| 03-017 | HTTPヘッダー | B | 未執筆 |
-| 03-018 | Host | B | 未執筆 |
-| 03-019 | Content-Type | B | 未執筆 |
-| 03-020 | Content-Length | B | 未執筆 |
-| 03-021 | Content-Encoding | B | 未執筆 |
-| 03-022 | Transfer-Encoding | B | 未執筆 |
-| 03-023 | Accept | B | 未執筆 |
-| 03-024 | Accept-Encoding | B | 未執筆 |
-| 03-025 | Accept-Language | B | 未執筆 |
-| 03-026 | Authorization | B | 未執筆 |
-| 03-027 | WWW-Authenticate | B | 未執筆 |
-| 03-028 | Vary | B | 未執筆 |
-| 03-029 | Location | B | 未執筆 |
-| 03-030 | Retry-After | B | 未執筆 |
-| 03-031 | Link | B | 未執筆 |
-| 03-032 | Forwarded | B | 未執筆 |
-| 03-033 | X-Forwarded-For | B | 未執筆 |
-| 03-034 | Keep-Alive | B | 未執筆 |
-| 03-035 | HTTP Upgrade | B | 未執筆 |
-| 03-036 | HTTPパイプライン | B | 未執筆 |
-| 03-037 | マルチプレキシング | B | 未執筆 |
-| 03-038 | HTTPストリーム | B | 未執筆 |
-| 03-039 | HTTPフレーム | B | 未執筆 |
-| 03-040 | HPACK | B | 未執筆 |
-| 03-041 | QPACK | B | 未執筆 |
-| 03-042 | Chunked Transfer Encoding | B | 未執筆 |
-| 03-043 | Range Request | B | 未執筆 |
-| 03-044 | Partial Content | C | 未執筆 |
-| 03-045 | Content Negotiation | C | 未執筆 |
-| 03-046 | Early Hints | C | 未執筆 |
-| 03-047 | HTTP Trailers | C | 未執筆 |
-| 03-048 | リダイレクト | C | 未執筆 |
-| 03-049 | HTTPプロキシ | C | 未執筆 |
-| 03-050 | HTTPトンネル | C | 未執筆 |
-| 03-051 | HTTP圧縮 | C | 未執筆 |
-| 03-052 | URI | C | 未執筆 |
-| 03-053 | URL | C | 未執筆 |
-| 03-054 | URLエンコード | C | 未執筆 |
-| 03-055 | クエリ文字列 | C | 未執筆 |
-| 03-056 | フラグメント | C | 未執筆 |
-| 03-057 | MIMEタイプ | C | 未執筆 |
-| 03-058 | multipart/form-data | C | 未執筆 |
-| 03-059 | If-Unmodified-Since | C | 未執筆 |
-| 03-060 | If-Range | C | 未執筆 |
-| 03-061 | Content-Range | C | 未執筆 |
-| 03-062 | Accept-Ranges | C | 未執筆 |
-| 03-063 | Allow | C | 未執筆 |
-| 03-064 | Expect: 100-continue | C | 未執筆 |
-| 03-065 | 421 Misdirected Request | C | 未執筆 |
-| 03-066 | 425 Too Early | C | 未執筆 |
-| 03-067 | 429 Too Many Requests | C | 未執筆 |
-| 03-068 | Via | C | 未執筆 |
-| 03-069 | HTTP Priority | C | 未執筆 |
-| 03-070 | Server-Timing | C | 未執筆 |
-| 03-071 | Alt-Svc | C | 未執筆 |
-| 03-072 | Client Hints | C | 未執筆 |
-| 03-073 | Reporting API | C | 未執筆 |
-| 03-074 | NEL | C | 未執筆 |
-| 03-075 | HTTP/2接続コアレッシング | C | 未執筆 |
-| 03-076 | HTTP/2フロー制御 | C | 未執筆 |
-| 03-077 | HTTP/2 GOAWAY | C | 未執筆 |
-| 03-078 | ホップバイホップヘッダー | C | 未執筆 |
+| 03-005 | リクエストターゲット | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-006 | ステータスコード | F | [個別初稿](entries/09-http-expanded.md) |
+| 03-007 | HTTPメソッドの安全性 | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-008 | HTTPメソッドの冪等性 | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-009 | GET | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-010 | POST | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-011 | PUT | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-012 | PATCH | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-013 | DELETE | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-014 | HEAD | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-015 | OPTIONS | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-016 | CONNECT | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-017 | HTTPヘッダー | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-018 | Host | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-019 | Content-Type | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-020 | Content-Length | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-021 | Content-Encoding | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-022 | Transfer-Encoding | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-023 | Accept | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-024 | Accept-Encoding | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-025 | Accept-Language | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-026 | Authorization | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-027 | WWW-Authenticate | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-028 | Vary | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-029 | Location | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-030 | Retry-After | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-031 | Link | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-032 | Forwarded | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-033 | X-Forwarded-For | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-034 | Keep-Alive | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-035 | HTTP Upgrade | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-036 | HTTPパイプライン | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-037 | マルチプレキシング | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-038 | HTTPストリーム | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-039 | HTTPフレーム | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-040 | HPACK | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-041 | QPACK | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-042 | Chunked Transfer Encoding | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-043 | Range Request | B | [個別初稿](entries/09-http-expanded.md) |
+| 03-044 | Partial Content | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-045 | Content Negotiation | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-046 | Early Hints | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-047 | HTTP Trailers | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-048 | リダイレクト | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-049 | HTTPプロキシ | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-050 | HTTPトンネル | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-051 | HTTP圧縮 | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-052 | URI | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-053 | URL | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-054 | URLエンコード | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-055 | クエリ文字列 | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-056 | フラグメント | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-057 | MIMEタイプ | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-058 | multipart/form-data | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-059 | If-Unmodified-Since | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-060 | If-Range | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-061 | Content-Range | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-062 | Accept-Ranges | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-063 | Allow | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-064 | Expect: 100-continue | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-065 | 421 Misdirected Request | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-066 | 425 Too Early | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-067 | 429 Too Many Requests | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-068 | Via | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-069 | HTTP Priority | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-070 | Server-Timing | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-071 | Alt-Svc | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-072 | Client Hints | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-073 | Reporting API | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-074 | NEL | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-075 | HTTP/2接続コアレッシング | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-076 | HTTP/2フロー制御 | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-077 | HTTP/2 GOAWAY | C | [個別初稿](entries/09-http-expanded.md) |
+| 03-078 | ホップバイホップヘッダー | C | [個別初稿](entries/09-http-expanded.md) |
 
 ## 04 TLS・証明書
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
 | 04-001 | TLSハンドシェイク | A | [個別初稿](entries/01-network.md) |
-| 04-002 | TLS 1.2 | B | 未執筆 |
-| 04-003 | TLS 1.3 | B | 未執筆 |
-| 04-004 | HTTPS | F | 未執筆 |
+| 04-002 | TLS 1.2 | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-003 | TLS 1.3 | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-004 | HTTPS | F | [個別初稿](entries/10-tls-expanded.md) |
 | 04-005 | 証明書チェーン | A | [個別初稿](entries/01-network.md) |
-| 04-006 | ルートCA | B | 未執筆 |
-| 04-007 | 中間CA | B | 未執筆 |
-| 04-008 | 信頼ストア | B | 未執筆 |
-| 04-009 | 自己署名証明書 | B | 未執筆 |
+| 04-006 | ルートCA | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-007 | 中間CA | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-008 | 信頼ストア | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-009 | 自己署名証明書 | B | [個別初稿](entries/10-tls-expanded.md) |
 | 04-010 | CSR | A | [個別初稿](entries/01-network.md) |
-| 04-011 | ワイルドカード証明書 | B | 未執筆 |
-| 04-012 | SAN | B | 未執筆 |
-| 04-013 | SNI | B | 未執筆 |
-| 04-014 | ALPN | B | 未執筆 |
-| 04-015 | mTLS | B | 未執筆 |
-| 04-016 | ACME | B | 未執筆 |
-| 04-017 | TLS終端 | B | 未執筆 |
-| 04-018 | TLSパススルー | B | 未執筆 |
-| 04-019 | セッション再開 | B | 未執筆 |
-| 04-020 | セッションチケット | B | 未執筆 |
-| 04-021 | 0-RTT | B | 未執筆 |
-| 04-022 | Forward Secrecy | C | 未執筆 |
-| 04-023 | 証明書失効 | C | 未執筆 |
-| 04-024 | CRL | C | 未執筆 |
-| 04-025 | OCSP | C | 未執筆 |
-| 04-026 | OCSP Stapling | C | 未執筆 |
-| 04-027 | Certificate Transparency | C | 未執筆 |
-| 04-028 | 証明書ピンニング | C | 未執筆 |
-| 04-029 | 暗号スイート | C | 未執筆 |
-| 04-030 | 証明書のホスト名検証 | C | 未執筆 |
-| 04-031 | 証明書の自動更新 | C | 未執筆 |
-| 04-032 | ACME HTTP-01 | C | 未執筆 |
-| 04-033 | ACME DNS-01 | C | 未執筆 |
-| 04-034 | TLSバージョン交渉 | C | 未執筆 |
-| 04-035 | TLSダウングレード対策 | C | 未執筆 |
-| 04-036 | ECH | C | 未執筆 |
-| 04-037 | TLSレコード | C | 未執筆 |
-| 04-038 | TLSアラート | C | 未執筆 |
+| 04-011 | ワイルドカード証明書 | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-012 | SAN | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-013 | SNI | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-014 | ALPN | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-015 | mTLS | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-016 | ACME | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-017 | TLS終端 | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-018 | TLSパススルー | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-019 | セッション再開 | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-020 | セッションチケット | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-021 | 0-RTT | B | [個別初稿](entries/10-tls-expanded.md) |
+| 04-022 | Forward Secrecy | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-023 | 証明書失効 | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-024 | CRL | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-025 | OCSP | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-026 | OCSP Stapling | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-027 | Certificate Transparency | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-028 | 証明書ピンニング | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-029 | 暗号スイート | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-030 | 証明書のホスト名検証 | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-031 | 証明書の自動更新 | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-032 | ACME HTTP-01 | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-033 | ACME DNS-01 | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-034 | TLSバージョン交渉 | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-035 | TLSダウングレード対策 | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-036 | ECH | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-037 | TLSレコード | C | [個別初稿](entries/10-tls-expanded.md) |
+| 04-038 | TLSアラート | C | [個別初稿](entries/10-tls-expanded.md) |
 
 ## 05 リアルタイム通信
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
 | 05-001 | WebSocket | A | [個別初稿](entries/01-network.md) |
-| 05-002 | WebSocketハンドシェイク | B | 未執筆 |
-| 05-003 | WebSocketフレーム | B | 未執筆 |
-| 05-004 | Ping/Pong | B | 未執筆 |
-| 05-005 | Heartbeat | B | 未執筆 |
-| 05-006 | 再接続処理 | B | 未執筆 |
+| 05-002 | WebSocketハンドシェイク | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-003 | WebSocketフレーム | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-004 | Ping/Pong | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-005 | Heartbeat | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-006 | 再接続処理 | B | [個別初稿](entries/11-realtime-expanded.md) |
 | 05-007 | SSE | A | [個別初稿](entries/01-network.md) |
-| 05-008 | EventSource | B | 未執筆 |
-| 05-009 | Last-Event-ID | B | 未執筆 |
-| 05-010 | ポーリング | B | 未執筆 |
-| 05-011 | ロングポーリング | B | 未執筆 |
+| 05-008 | EventSource | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-009 | Last-Event-ID | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-010 | ポーリング | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-011 | ロングポーリング | B | [個別初稿](entries/11-realtime-expanded.md) |
 | 05-012 | WebRTC | A | [個別初稿](entries/01-network.md) |
-| 05-013 | ICE | B | 未執筆 |
-| 05-014 | STUN | B | 未執筆 |
-| 05-015 | TURN | B | 未執筆 |
-| 05-016 | SDP | B | 未執筆 |
-| 05-017 | シグナリング | B | 未執筆 |
-| 05-018 | P2P | B | 未執筆 |
-| 05-019 | DataChannel | B | 未執筆 |
-| 05-020 | RTP | B | 未執筆 |
-| 05-021 | RTCP | B | 未執筆 |
-| 05-022 | SRTP | B | 未執筆 |
-| 05-023 | DTLS | B | 未執筆 |
-| 05-024 | Trickle ICE | B | 未執筆 |
-| 05-025 | SFU | C | 未執筆 |
-| 05-026 | MCU | C | 未執筆 |
-| 05-027 | WebTransport | C | 未執筆 |
-| 05-028 | Socket.IO | C | 未執筆 |
+| 05-013 | ICE | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-014 | STUN | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-015 | TURN | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-016 | SDP | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-017 | シグナリング | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-018 | P2P | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-019 | DataChannel | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-020 | RTP | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-021 | RTCP | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-022 | SRTP | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-023 | DTLS | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-024 | Trickle ICE | B | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-025 | SFU | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-026 | MCU | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-027 | WebTransport | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-028 | Socket.IO | C | [個別初稿](entries/11-realtime-expanded.md) |
 | 05-029 | Web Push | A | [個別初稿](entries/01-network.md) |
-| 05-030 | Push API | C | 未執筆 |
-| 05-031 | WebSub | C | 未執筆 |
-| 05-032 | WebSocketのOrigin検証 | C | 未執筆 |
-| 05-033 | WebSocketのバックプレッシャー | C | 未執筆 |
-| 05-034 | WebSocket接続のスケーリング | C | 未執筆 |
-| 05-035 | SSE再接続間隔 | C | 未執筆 |
-| 05-036 | SSEのプロキシバッファリング | C | 未執筆 |
-| 05-037 | ICE Candidate | C | 未執筆 |
-| 05-038 | ICE Restart | C | 未執筆 |
-| 05-039 | Simulcast | C | 未執筆 |
-| 05-040 | Scalable Video Coding | C | 未執筆 |
-| 05-041 | Jitter Buffer | C | 未執筆 |
-| 05-042 | WebRTC統計情報 | C | 未執筆 |
-| 05-043 | permessage-deflate | C | 未執筆 |
+| 05-030 | Push API | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-031 | WebSub | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-032 | WebSocketのOrigin検証 | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-033 | WebSocketのバックプレッシャー | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-034 | WebSocket接続のスケーリング | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-035 | SSE再接続間隔 | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-036 | SSEのプロキシバッファリング | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-037 | ICE Candidate | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-038 | ICE Restart | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-039 | Simulcast | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-040 | Scalable Video Coding | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-041 | Jitter Buffer | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-042 | WebRTC統計情報 | C | [個別初稿](entries/11-realtime-expanded.md) |
+| 05-043 | permessage-deflate | C | [個別初稿](entries/11-realtime-expanded.md) |
 
 ## 06 HTML
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 06-001 | HTMLパーサー | B | 未執筆 |
-| 06-002 | DOCTYPE | B | 未執筆 |
-| 06-003 | Quirks Mode | B | 未執筆 |
-| 06-004 | セマンティックHTML | B | 未執筆 |
-| 06-005 | DOMツリー | B | 未執筆 |
-| 06-006 | フォーム送信 | B | 未執筆 |
-| 06-007 | FormData | B | 未執筆 |
-| 06-008 | Constraint Validation | B | 未執筆 |
-| 06-009 | HTML Sanitizer | B | 未執筆 |
-| 06-010 | Custom Elements | B | 未執筆 |
-| 06-011 | Shadow DOM | B | 未執筆 |
-| 06-012 | Web Components | B | 未執筆 |
-| 06-013 | Slot | B | 未執筆 |
-| 06-014 | Template | B | 未執筆 |
-| 06-015 | iframe | B | 未執筆 |
-| 06-016 | srcdoc | B | 未執筆 |
-| 06-017 | dialog | B | 未執筆 |
-| 06-018 | Popover API | B | 未執筆 |
-| 06-019 | inert | B | 未執筆 |
-| 06-020 | ContentEditable | C | 未執筆 |
-| 06-021 | Responsive Images | C | 未執筆 |
-| 06-022 | srcset | C | 未執筆 |
-| 06-023 | sizes | C | 未執筆 |
-| 06-024 | picture | C | 未執筆 |
-| 06-025 | HTMLメタデータ | C | 未執筆 |
-| 06-026 | HTMLトークナイザ | C | 未執筆 |
-| 06-027 | HTMLツリー構築 | C | 未執筆 |
-| 06-028 | scriptのasyncとdefer | C | 未執筆 |
-| 06-029 | Module Script | C | 未執筆 |
-| 06-030 | Import Maps | C | 未執筆 |
-| 06-031 | フォームのsuccessful controls | C | 未執筆 |
-| 06-032 | DOM属性とプロパティ | C | 未執筆 |
-| 06-033 | HTML Entity | C | 未執筆 |
+| 06-001 | HTMLパーサー | B | [個別初稿](entries/12-html.md) |
+| 06-002 | DOCTYPE | B | [個別初稿](entries/12-html.md) |
+| 06-003 | Quirks Mode | B | [個別初稿](entries/12-html.md) |
+| 06-004 | セマンティックHTML | B | [個別初稿](entries/12-html.md) |
+| 06-005 | DOMツリー | B | [個別初稿](entries/12-html.md) |
+| 06-006 | フォーム送信 | B | [個別初稿](entries/12-html.md) |
+| 06-007 | FormData | B | [個別初稿](entries/12-html.md) |
+| 06-008 | Constraint Validation | B | [個別初稿](entries/12-html.md) |
+| 06-009 | HTML Sanitizer | B | [個別初稿](entries/12-html.md) |
+| 06-010 | Custom Elements | B | [個別初稿](entries/12-html.md) |
+| 06-011 | Shadow DOM | B | [個別初稿](entries/12-html.md) |
+| 06-012 | Web Components | B | [個別初稿](entries/12-html.md) |
+| 06-013 | Slot | B | [個別初稿](entries/12-html.md) |
+| 06-014 | Template | B | [個別初稿](entries/12-html.md) |
+| 06-015 | iframe | B | [個別初稿](entries/12-html.md) |
+| 06-016 | srcdoc | B | [個別初稿](entries/12-html.md) |
+| 06-017 | dialog | B | [個別初稿](entries/12-html.md) |
+| 06-018 | Popover API | B | [個別初稿](entries/12-html.md) |
+| 06-019 | inert | B | [個別初稿](entries/12-html.md) |
+| 06-020 | ContentEditable | C | [個別初稿](entries/12-html.md) |
+| 06-021 | Responsive Images | C | [個別初稿](entries/12-html.md) |
+| 06-022 | srcset | C | [個別初稿](entries/12-html.md) |
+| 06-023 | sizes | C | [個別初稿](entries/12-html.md) |
+| 06-024 | picture | C | [個別初稿](entries/12-html.md) |
+| 06-025 | HTMLメタデータ | C | [個別初稿](entries/12-html.md) |
+| 06-026 | HTMLトークナイザ | C | [個別初稿](entries/12-html.md) |
+| 06-027 | HTMLツリー構築 | C | [個別初稿](entries/12-html.md) |
+| 06-028 | scriptのasyncとdefer | C | [個別初稿](entries/12-html.md) |
+| 06-029 | Module Script | C | [個別初稿](entries/12-html.md) |
+| 06-030 | Import Maps | C | [個別初稿](entries/12-html.md) |
+| 06-031 | フォームのsuccessful controls | C | [個別初稿](entries/12-html.md) |
+| 06-032 | DOM属性とプロパティ | C | [個別初稿](entries/12-html.md) |
+| 06-033 | HTML Entity | C | [個別初稿](entries/12-html.md) |
 
 ## 07 CSS
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 07-001 | 詳細度 | B | 未執筆 |
-| 07-002 | カスケード | B | 未執筆 |
-| 07-003 | 継承 | B | 未執筆 |
-| 07-004 | Cascade Layers | B | 未執筆 |
-| 07-005 | CSS Variables | B | 未執筆 |
-| 07-006 | Computed Value | B | 未執筆 |
-| 07-007 | Used Value | B | 未執筆 |
-| 07-008 | Box Model | B | 未執筆 |
-| 07-009 | Box Sizing | B | 未執筆 |
-| 07-010 | Containing Block | B | 未執筆 |
-| 07-011 | Stacking Context | B | 未執筆 |
-| 07-012 | BFC | B | 未執筆 |
-| 07-013 | Formatting Context | B | 未執筆 |
-| 07-014 | Margin Collapsing | B | 未執筆 |
-| 07-015 | Flexbox | B | 未執筆 |
-| 07-016 | Grid | B | 未執筆 |
-| 07-017 | Subgrid | B | 未執筆 |
-| 07-018 | Container Queries | B | 未執筆 |
-| 07-019 | Media Queries | B | 未執筆 |
-| 07-020 | Logical Properties | B | 未執筆 |
-| 07-021 | Writing Mode | B | 未執筆 |
-| 07-022 | Intrinsic Sizing | B | 未執筆 |
-| 07-023 | Viewport Units | B | 未執筆 |
-| 07-024 | Dynamic Viewport Units | B | 未執筆 |
-| 07-025 | Scroll Snap | C | 未執筆 |
-| 07-026 | Scroll Anchoring | C | 未執筆 |
-| 07-027 | Scroll-driven Animations | C | 未執筆 |
-| 07-028 | View Transitions | C | 未執筆 |
-| 07-029 | CSS Houdini | C | 未執筆 |
-| 07-030 | CSS Modules | C | 未執筆 |
-| 07-031 | CSS-in-JS | C | 未執筆 |
-| 07-032 | Utility-first CSS | C | 未執筆 |
-| 07-033 | Design Tokens | C | 未執筆 |
-| 07-034 | CSS Containment | C | 未執筆 |
-| 07-035 | content-visibility | C | 未執筆 |
-| 07-036 | CSS Nesting | C | 未執筆 |
-| 07-037 | CSS Scope | C | 未執筆 |
-| 07-038 | CSS Anchor Positioning | C | 未執筆 |
-| 07-039 | CSS AnimationとTransition | C | 未執筆 |
-| 07-040 | CSS Reset | C | 未執筆 |
-| 07-041 | CSS Normalization | C | 未執筆 |
-| 07-042 | CSS Typed OM | C | 未執筆 |
+| 07-001 | 詳細度 | B | [個別初稿](entries/13-css.md) |
+| 07-002 | カスケード | B | [個別初稿](entries/13-css.md) |
+| 07-003 | 継承 | B | [個別初稿](entries/13-css.md) |
+| 07-004 | Cascade Layers | B | [個別初稿](entries/13-css.md) |
+| 07-005 | CSS Variables | B | [個別初稿](entries/13-css.md) |
+| 07-006 | Computed Value | B | [個別初稿](entries/13-css.md) |
+| 07-007 | Used Value | B | [個別初稿](entries/13-css.md) |
+| 07-008 | Box Model | B | [個別初稿](entries/13-css.md) |
+| 07-009 | Box Sizing | B | [個別初稿](entries/13-css.md) |
+| 07-010 | Containing Block | B | [個別初稿](entries/13-css.md) |
+| 07-011 | Stacking Context | B | [個別初稿](entries/13-css.md) |
+| 07-012 | BFC | B | [個別初稿](entries/13-css.md) |
+| 07-013 | Formatting Context | B | [個別初稿](entries/13-css.md) |
+| 07-014 | Margin Collapsing | B | [個別初稿](entries/13-css.md) |
+| 07-015 | Flexbox | B | [個別初稿](entries/13-css.md) |
+| 07-016 | Grid | B | [個別初稿](entries/13-css.md) |
+| 07-017 | Subgrid | B | [個別初稿](entries/13-css.md) |
+| 07-018 | Container Queries | B | [個別初稿](entries/13-css.md) |
+| 07-019 | Media Queries | B | [個別初稿](entries/13-css.md) |
+| 07-020 | Logical Properties | B | [個別初稿](entries/13-css.md) |
+| 07-021 | Writing Mode | B | [個別初稿](entries/13-css.md) |
+| 07-022 | Intrinsic Sizing | B | [個別初稿](entries/13-css.md) |
+| 07-023 | Viewport Units | B | [個別初稿](entries/13-css.md) |
+| 07-024 | Dynamic Viewport Units | B | [個別初稿](entries/13-css.md) |
+| 07-025 | Scroll Snap | C | [個別初稿](entries/13-css.md) |
+| 07-026 | Scroll Anchoring | C | [個別初稿](entries/13-css.md) |
+| 07-027 | Scroll-driven Animations | C | [個別初稿](entries/13-css.md) |
+| 07-028 | View Transitions | C | [個別初稿](entries/13-css.md) |
+| 07-029 | CSS Houdini | C | [個別初稿](entries/13-css.md) |
+| 07-030 | CSS Modules | C | [個別初稿](entries/13-css.md) |
+| 07-031 | CSS-in-JS | C | [個別初稿](entries/13-css.md) |
+| 07-032 | Utility-first CSS | C | [個別初稿](entries/13-css.md) |
+| 07-033 | Design Tokens | C | [個別初稿](entries/13-css.md) |
+| 07-034 | CSS Containment | C | [個別初稿](entries/13-css.md) |
+| 07-035 | content-visibility | C | [個別初稿](entries/13-css.md) |
+| 07-036 | CSS Nesting | C | [個別初稿](entries/13-css.md) |
+| 07-037 | CSS Scope | C | [個別初稿](entries/13-css.md) |
+| 07-038 | CSS Anchor Positioning | C | [個別初稿](entries/13-css.md) |
+| 07-039 | CSS AnimationとTransition | C | [個別初稿](entries/13-css.md) |
+| 07-040 | CSS Reset | C | [個別初稿](entries/13-css.md) |
+| 07-041 | CSS Normalization | C | [個別初稿](entries/13-css.md) |
+| 07-042 | CSS Typed OM | C | [個別初稿](entries/13-css.md) |
 
 ## 08 ブラウザ内部
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 08-001 | ブラウザのマルチプロセス構成 | B | 未執筆 |
-| 08-002 | サイト分離 | B | 未執筆 |
-| 08-003 | レンダラープロセス | B | 未執筆 |
-| 08-004 | ネットワークプロセス | B | 未執筆 |
-| 08-005 | GPUプロセス | B | 未執筆 |
+| 08-001 | ブラウザのマルチプロセス構成 | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-002 | サイト分離 | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-003 | レンダラープロセス | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-004 | ネットワークプロセス | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-005 | GPUプロセス | B | [個別初稿](entries/14-browser-internals.md) |
 | 08-006 | DOM | A | [個別初稿](entries/02-browser.md) |
 | 08-007 | CSSOM | A | [個別初稿](entries/02-browser.md) |
-| 08-008 | レンダリングツリー | B | 未執筆 |
-| 08-009 | クリティカルレンダリングパス | B | 未執筆 |
-| 08-010 | Style Recalculation | B | 未執筆 |
-| 08-011 | Layout | B | 未執筆 |
-| 08-012 | Paint | B | 未執筆 |
-| 08-013 | Rasterization | B | 未執筆 |
-| 08-014 | Composite | B | 未執筆 |
-| 08-015 | リフロー | B | 未執筆 |
-| 08-016 | リペイント | B | 未執筆 |
-| 08-017 | レイヤー昇格 | B | 未執筆 |
-| 08-018 | Layout Thrashing | B | 未執筆 |
+| 08-008 | レンダリングツリー | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-009 | クリティカルレンダリングパス | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-010 | Style Recalculation | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-011 | Layout | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-012 | Paint | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-013 | Rasterization | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-014 | Composite | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-015 | リフロー | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-016 | リペイント | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-017 | レイヤー昇格 | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-018 | Layout Thrashing | B | [個別初稿](entries/14-browser-internals.md) |
 | 08-019 | イベントループ | A | [個別初稿](entries/02-browser.md) |
-| 08-020 | タスク | B | 未執筆 |
+| 08-020 | タスク | B | [個別初稿](entries/14-browser-internals.md) |
 | 08-021 | マイクロタスク | A | [個別初稿](entries/02-browser.md) |
-| 08-022 | レンダリング機会 | B | 未執筆 |
-| 08-023 | requestAnimationFrame | B | 未執筆 |
-| 08-024 | requestIdleCallback | B | 未執筆 |
-| 08-025 | Document Lifecycle | C | 未執筆 |
-| 08-026 | BFCache | C | 未執筆 |
-| 08-027 | Page Visibility | C | 未執筆 |
-| 08-028 | Speculation Rules | C | 未執筆 |
-| 08-029 | プリレンダリング | C | 未執筆 |
-| 08-030 | ブラウザ互換性 | C | 未執筆 |
-| 08-031 | Feature Detection | C | 未執筆 |
-| 08-032 | DOMイベント伝播 | C | 未執筆 |
-| 08-033 | イベントキャプチャ | C | 未執筆 |
-| 08-034 | イベントバブリング | C | 未執筆 |
-| 08-035 | Event Delegation | C | 未執筆 |
-| 08-036 | Passive Event Listener | C | 未執筆 |
-| 08-037 | イベントのデフォルト動作 | C | 未執筆 |
-| 08-038 | Composed Event | C | 未執筆 |
-| 08-039 | Shadow DOM Retargeting | C | 未執筆 |
-| 08-040 | HTMLパースブロッキング | C | 未執筆 |
-| 08-041 | ユーザーアクティベーション | C | 未執筆 |
-| 08-042 | Task Source | C | 未執筆 |
+| 08-022 | レンダリング機会 | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-023 | requestAnimationFrame | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-024 | requestIdleCallback | B | [個別初稿](entries/14-browser-internals.md) |
+| 08-025 | Document Lifecycle | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-026 | BFCache | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-027 | Page Visibility | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-028 | Speculation Rules | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-029 | プリレンダリング | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-030 | ブラウザ互換性 | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-031 | Feature Detection | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-032 | DOMイベント伝播 | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-033 | イベントキャプチャ | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-034 | イベントバブリング | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-035 | Event Delegation | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-036 | Passive Event Listener | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-037 | イベントのデフォルト動作 | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-038 | Composed Event | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-039 | Shadow DOM Retargeting | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-040 | HTMLパースブロッキング | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-041 | ユーザーアクティベーション | C | [個別初稿](entries/14-browser-internals.md) |
+| 08-042 | Task Source | C | [個別初稿](entries/14-browser-internals.md) |
 
 ## 09 JavaScript内部
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 09-001 | レキシカルスコープ | B | 未執筆 |
-| 09-002 | クロージャ | B | 未執筆 |
-| 09-003 | プロトタイプチェーン | B | 未執筆 |
-| 09-004 | Hoisting | B | 未執筆 |
-| 09-005 | Temporal Dead Zone | B | 未執筆 |
-| 09-006 | this束縛 | B | 未執筆 |
-| 09-007 | Call Stack | B | 未執筆 |
-| 09-008 | Heap | B | 未執筆 |
-| 09-009 | Promise | B | 未執筆 |
-| 09-010 | async/await | B | 未執筆 |
-| 09-011 | thenable | B | 未執筆 |
-| 09-012 | Promise.all | B | 未執筆 |
-| 09-013 | Promise.allSettled | B | 未執筆 |
-| 09-014 | Promise.race | B | 未執筆 |
-| 09-015 | Promise.any | B | 未執筆 |
-| 09-016 | Generator | B | 未執筆 |
-| 09-017 | Iterator | B | 未執筆 |
-| 09-018 | Async Iterator | B | 未執筆 |
-| 09-019 | Proxy | B | 未執筆 |
-| 09-020 | Reflect | B | 未執筆 |
-| 09-021 | WeakMap | B | 未執筆 |
-| 09-022 | WeakSet | B | 未執筆 |
-| 09-023 | WeakRef | B | 未執筆 |
-| 09-024 | Symbol | B | 未執筆 |
-| 09-025 | BigInt | B | 未執筆 |
-| 09-026 | TypedArray | B | 未執筆 |
-| 09-027 | ArrayBuffer | B | 未執筆 |
-| 09-028 | SharedArrayBuffer | B | 未執筆 |
-| 09-029 | Atomics | B | 未執筆 |
-| 09-030 | structuredClone | B | 未執筆 |
-| 09-031 | Transferable Objects | B | 未執筆 |
-| 09-032 | Hidden Class | C | 未執筆 |
-| 09-033 | Inline Cache | C | 未執筆 |
-| 09-034 | JIT | F | 未執筆 |
-| 09-035 | Deoptimization | C | 未執筆 |
-| 09-036 | ガベージコレクション | F | 未執筆 |
-| 09-037 | Mark and Sweep | C | 未執筆 |
-| 09-038 | 世代別GC | C | 未執筆 |
-| 09-039 | Stop the World | C | 未執筆 |
-| 09-040 | メモリリーク | C | 未執筆 |
-| 09-041 | ESM | C | 未執筆 |
-| 09-042 | CommonJS | C | 未執筆 |
-| 09-043 | Dynamic Import | C | 未執筆 |
-| 09-044 | ECMAScript Realm | C | 未執筆 |
-| 09-045 | Execution Context | C | 未執筆 |
-| 09-046 | Lexical Environment | C | 未執筆 |
-| 09-047 | Strict Mode | C | 未執筆 |
-| 09-048 | Property Descriptor | C | 未執筆 |
-| 09-049 | Object.freeze | C | 未執筆 |
-| 09-050 | 浅いコピーと深いコピー | C | 未執筆 |
-| 09-051 | ES Module Live Binding | C | 未執筆 |
-| 09-052 | Top-level Await | C | 未執筆 |
-| 09-053 | Promise Job | C | 未執筆 |
-| 09-054 | Unhandled Rejection | C | 未執筆 |
-| 09-055 | FinalizationRegistry | C | 未執筆 |
-| 09-056 | Event Loop Starvation | C | 未執筆 |
+| 09-001 | レキシカルスコープ | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-002 | クロージャ | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-003 | プロトタイプチェーン | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-004 | Hoisting | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-005 | Temporal Dead Zone | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-006 | this束縛 | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-007 | Call Stack | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-008 | Heap | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-009 | Promise | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-010 | async/await | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-011 | thenable | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-012 | Promise.all | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-013 | Promise.allSettled | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-014 | Promise.race | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-015 | Promise.any | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-016 | Generator | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-017 | Iterator | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-018 | Async Iterator | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-019 | Proxy | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-020 | Reflect | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-021 | WeakMap | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-022 | WeakSet | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-023 | WeakRef | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-024 | Symbol | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-025 | BigInt | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-026 | TypedArray | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-027 | ArrayBuffer | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-028 | SharedArrayBuffer | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-029 | Atomics | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-030 | structuredClone | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-031 | Transferable Objects | B | [個別初稿](entries/15-javascript-internals.md) |
+| 09-032 | Hidden Class | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-033 | Inline Cache | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-034 | JIT | F | [個別初稿](entries/15-javascript-internals.md) |
+| 09-035 | Deoptimization | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-036 | ガベージコレクション | F | [個別初稿](entries/15-javascript-internals.md) |
+| 09-037 | Mark and Sweep | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-038 | 世代別GC | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-039 | Stop the World | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-040 | メモリリーク | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-041 | ESM | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-042 | CommonJS | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-043 | Dynamic Import | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-044 | ECMAScript Realm | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-045 | Execution Context | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-046 | Lexical Environment | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-047 | Strict Mode | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-048 | Property Descriptor | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-049 | Object.freeze | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-050 | 浅いコピーと深いコピー | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-051 | ES Module Live Binding | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-052 | Top-level Await | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-053 | Promise Job | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-054 | Unhandled Rejection | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-055 | FinalizationRegistry | C | [個別初稿](entries/15-javascript-internals.md) |
+| 09-056 | Event Loop Starvation | C | [個別初稿](entries/15-javascript-internals.md) |
 
 ## 10 TypeScript
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 10-001 | 構造的型付け | B | 未執筆 |
-| 10-002 | 型推論 | B | 未執筆 |
-| 10-003 | 型ガード | B | 未執筆 |
-| 10-004 | 型の絞り込み | B | 未執筆 |
-| 10-005 | 型消去 | B | 未執筆 |
-| 10-006 | Generics | B | 未執筆 |
-| 10-007 | Discriminated Union | B | 未執筆 |
-| 10-008 | Union Type | B | 未執筆 |
-| 10-009 | Intersection Type | B | 未執筆 |
-| 10-010 | Conditional Types | B | 未執筆 |
-| 10-011 | Mapped Types | B | 未執筆 |
-| 10-012 | Template Literal Types | B | 未執筆 |
-| 10-013 | Utility Types | B | 未執筆 |
-| 10-014 | Type Predicate | B | 未執筆 |
-| 10-015 | Assertion Function | B | 未執筆 |
-| 10-016 | unknown | B | 未執筆 |
-| 10-017 | never | B | 未執筆 |
-| 10-018 | any | B | 未執筆 |
-| 10-019 | satisfies | B | 未執筆 |
-| 10-020 | as const | B | 未執筆 |
-| 10-021 | Declaration Merging | B | 未執筆 |
-| 10-022 | Ambient Declaration | C | 未執筆 |
-| 10-023 | 型の共変性と反変性 | C | 未執筆 |
-| 10-024 | Branded Type | C | 未執筆 |
-| 10-025 | 型と実行時バリデーション | C | 未執筆 |
-| 10-026 | Project References | C | 未執筆 |
-| 10-027 | TypeScript strictモード | C | 未執筆 |
-| 10-028 | noUncheckedIndexedAccess | C | 未執筆 |
-| 10-029 | exactOptionalPropertyTypes | C | 未執筆 |
-| 10-030 | Overload Signature | C | 未執筆 |
-| 10-031 | infer | C | 未執筆 |
-| 10-032 | Distributive Conditional Types | C | 未執筆 |
-| 10-033 | Recursive Types | C | 未執筆 |
-| 10-034 | Indexed Access Types | C | 未執筆 |
-| 10-035 | keyof | C | 未執筆 |
-| 10-036 | typeof型演算子 | C | 未執筆 |
-| 10-037 | 型宣言ファイル | C | 未執筆 |
-| 10-038 | 型の健全性 | C | 未執筆 |
+| 10-001 | 構造的型付け | B | [個別初稿](entries/16-typescript.md) |
+| 10-002 | 型推論 | B | [個別初稿](entries/16-typescript.md) |
+| 10-003 | 型ガード | B | [個別初稿](entries/16-typescript.md) |
+| 10-004 | 型の絞り込み | B | [個別初稿](entries/16-typescript.md) |
+| 10-005 | 型消去 | B | [個別初稿](entries/16-typescript.md) |
+| 10-006 | Generics | B | [個別初稿](entries/16-typescript.md) |
+| 10-007 | Discriminated Union | B | [個別初稿](entries/16-typescript.md) |
+| 10-008 | Union Type | B | [個別初稿](entries/16-typescript.md) |
+| 10-009 | Intersection Type | B | [個別初稿](entries/16-typescript.md) |
+| 10-010 | Conditional Types | B | [個別初稿](entries/16-typescript.md) |
+| 10-011 | Mapped Types | B | [個別初稿](entries/16-typescript.md) |
+| 10-012 | Template Literal Types | B | [個別初稿](entries/16-typescript.md) |
+| 10-013 | Utility Types | B | [個別初稿](entries/16-typescript.md) |
+| 10-014 | Type Predicate | B | [個別初稿](entries/16-typescript.md) |
+| 10-015 | Assertion Function | B | [個別初稿](entries/16-typescript.md) |
+| 10-016 | unknown | B | [個別初稿](entries/16-typescript.md) |
+| 10-017 | never | B | [個別初稿](entries/16-typescript.md) |
+| 10-018 | any | B | [個別初稿](entries/16-typescript.md) |
+| 10-019 | satisfies | B | [個別初稿](entries/16-typescript.md) |
+| 10-020 | as const | B | [個別初稿](entries/16-typescript.md) |
+| 10-021 | Declaration Merging | B | [個別初稿](entries/16-typescript.md) |
+| 10-022 | Ambient Declaration | C | [個別初稿](entries/16-typescript.md) |
+| 10-023 | 型の共変性と反変性 | C | [個別初稿](entries/16-typescript.md) |
+| 10-024 | Branded Type | C | [個別初稿](entries/16-typescript.md) |
+| 10-025 | 型と実行時バリデーション | C | [個別初稿](entries/16-typescript.md) |
+| 10-026 | Project References | C | [個別初稿](entries/16-typescript.md) |
+| 10-027 | TypeScript strictモード | C | [個別初稿](entries/16-typescript.md) |
+| 10-028 | noUncheckedIndexedAccess | C | [個別初稿](entries/16-typescript.md) |
+| 10-029 | exactOptionalPropertyTypes | C | [個別初稿](entries/16-typescript.md) |
+| 10-030 | Overload Signature | C | [個別初稿](entries/16-typescript.md) |
+| 10-031 | infer | C | [個別初稿](entries/16-typescript.md) |
+| 10-032 | Distributive Conditional Types | C | [個別初稿](entries/16-typescript.md) |
+| 10-033 | Recursive Types | C | [個別初稿](entries/16-typescript.md) |
+| 10-034 | Indexed Access Types | C | [個別初稿](entries/16-typescript.md) |
+| 10-035 | keyof | C | [個別初稿](entries/16-typescript.md) |
+| 10-036 | typeof型演算子 | C | [個別初稿](entries/16-typescript.md) |
+| 10-037 | 型宣言ファイル | C | [個別初稿](entries/16-typescript.md) |
+| 10-038 | 型の健全性 | C | [個別初稿](entries/16-typescript.md) |
 
 ## 11 ブラウザAPI
 
