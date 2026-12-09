@@ -525,67 +525,67 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 11-001 | Fetch API | B | 未執筆 |
-| 11-002 | XMLHttpRequest | B | 未執筆 |
-| 11-003 | AbortController | B | 未執筆 |
-| 11-004 | Streams API | B | 未執筆 |
-| 11-005 | ReadableStream | B | 未執筆 |
-| 11-006 | WritableStream | B | 未執筆 |
-| 11-007 | TransformStream | B | 未執筆 |
-| 11-008 | URL API | B | 未執筆 |
-| 11-009 | URLSearchParams | B | 未執筆 |
-| 11-010 | Blob | B | 未執筆 |
-| 11-011 | File | B | 未執筆 |
-| 11-012 | FileReader | B | 未執筆 |
-| 11-013 | File System Access API | B | 未執筆 |
-| 11-014 | Clipboard API | B | 未執筆 |
-| 11-015 | Drag and Drop API | B | 未執筆 |
-| 11-016 | History API | B | 未執筆 |
-| 11-017 | Navigation API | B | 未執筆 |
-| 11-018 | Intersection Observer | B | 未執筆 |
-| 11-019 | MutationObserver | B | 未執筆 |
-| 11-020 | ResizeObserver | B | 未執筆 |
-| 11-021 | Performance API | B | 未執筆 |
-| 11-022 | Resource Timing | B | 未執筆 |
-| 11-023 | Navigation Timing | B | 未執筆 |
-| 11-024 | Web Worker | B | 未執筆 |
-| 11-025 | Shared Worker | B | 未執筆 |
+| 11-001 | Fetch API | B | [個別初稿](entries/17-browser-api.md) |
+| 11-002 | XMLHttpRequest | B | [個別初稿](entries/17-browser-api.md) |
+| 11-003 | AbortController | B | [個別初稿](entries/17-browser-api.md) |
+| 11-004 | Streams API | B | [個別初稿](entries/17-browser-api.md) |
+| 11-005 | ReadableStream | B | [個別初稿](entries/17-browser-api.md) |
+| 11-006 | WritableStream | B | [個別初稿](entries/17-browser-api.md) |
+| 11-007 | TransformStream | B | [個別初稿](entries/17-browser-api.md) |
+| 11-008 | URL API | B | [個別初稿](entries/17-browser-api.md) |
+| 11-009 | URLSearchParams | B | [個別初稿](entries/17-browser-api.md) |
+| 11-010 | Blob | B | [個別初稿](entries/17-browser-api.md) |
+| 11-011 | File | B | [個別初稿](entries/17-browser-api.md) |
+| 11-012 | FileReader | B | [個別初稿](entries/17-browser-api.md) |
+| 11-013 | File System Access API | B | [個別初稿](entries/17-browser-api.md) |
+| 11-014 | Clipboard API | B | [個別初稿](entries/17-browser-api.md) |
+| 11-015 | Drag and Drop API | B | [個別初稿](entries/17-browser-api.md) |
+| 11-016 | History API | B | [個別初稿](entries/17-browser-api.md) |
+| 11-017 | Navigation API | B | [個別初稿](entries/17-browser-api.md) |
+| 11-018 | Intersection Observer | B | [個別初稿](entries/17-browser-api.md) |
+| 11-019 | MutationObserver | B | [個別初稿](entries/17-browser-api.md) |
+| 11-020 | ResizeObserver | B | [個別初稿](entries/17-browser-api.md) |
+| 11-021 | Performance API | B | [個別初稿](entries/17-browser-api.md) |
+| 11-022 | Resource Timing | B | [個別初稿](entries/17-browser-api.md) |
+| 11-023 | Navigation Timing | B | [個別初稿](entries/17-browser-api.md) |
+| 11-024 | Web Worker | B | [個別初稿](entries/17-browser-api.md) |
+| 11-025 | Shared Worker | B | [個別初稿](entries/17-browser-api.md) |
 | 11-026 | Service Worker | A | [個別初稿](entries/02-browser.md) |
-| 11-027 | BroadcastChannel | B | 未執筆 |
-| 11-028 | MessageChannel | B | 未執筆 |
-| 11-029 | postMessage | B | 未執筆 |
-| 11-030 | WebAssembly | B | 未執筆 |
-| 11-031 | WebGPU | B | 未執筆 |
-| 11-032 | Geolocation | B | 未執筆 |
-| 11-033 | Web Locks | B | 未執筆 |
-| 11-034 | Web Share | B | 未執筆 |
-| 11-035 | Screen Wake Lock | C | 未執筆 |
-| 11-036 | Notifications API | C | 未執筆 |
-| 11-037 | Credential Management API | C | 未執筆 |
-| 11-038 | Web Bluetooth | C | 未執筆 |
-| 11-039 | WebUSB | C | 未執筆 |
-| 11-040 | Web Serial | C | 未執筆 |
-| 11-041 | Navigation Preload | C | 未執筆 |
-| 11-042 | AbortSignal | C | 未執筆 |
-| 11-043 | AbortSignal.timeout | C | 未執筆 |
-| 11-044 | AbortSignal.any | C | 未執筆 |
-| 11-045 | Fetchのcredentials | C | 未執筆 |
-| 11-046 | Fetchのmode | C | 未執筆 |
-| 11-047 | Fetchのredirect | C | 未執筆 |
-| 11-048 | Fetchのcache | C | 未執筆 |
-| 11-049 | RequestとResponse | C | 未執筆 |
-| 11-050 | Headers API | C | 未執筆 |
-| 11-051 | ReadableStream BYOB | C | 未執筆 |
-| 11-052 | Compression Streams | C | 未執筆 |
-| 11-053 | TextEncoder | C | 未執筆 |
-| 11-054 | TextDecoder | C | 未執筆 |
-| 11-055 | Web Crypto API | C | 未執筆 |
-| 11-056 | PerformanceObserver | C | 未執筆 |
-| 11-057 | ReportingObserver | C | 未執筆 |
-| 11-058 | Payment Request API | C | 未執筆 |
-| 11-059 | URLPattern | C | 未執筆 |
-| 11-060 | Intl.Segmenter | C | 未執筆 |
-| 11-061 | Scheduler API | C | 未執筆 |
+| 11-027 | BroadcastChannel | B | [個別初稿](entries/17-browser-api.md) |
+| 11-028 | MessageChannel | B | [個別初稿](entries/17-browser-api.md) |
+| 11-029 | postMessage | B | [個別初稿](entries/17-browser-api.md) |
+| 11-030 | WebAssembly | B | [個別初稿](entries/17-browser-api.md) |
+| 11-031 | WebGPU | B | [個別初稿](entries/17-browser-api.md) |
+| 11-032 | Geolocation | B | [個別初稿](entries/17-browser-api.md) |
+| 11-033 | Web Locks | B | [個別初稿](entries/17-browser-api.md) |
+| 11-034 | Web Share | B | [個別初稿](entries/17-browser-api.md) |
+| 11-035 | Screen Wake Lock | C | [個別初稿](entries/17-browser-api.md) |
+| 11-036 | Notifications API | C | [個別初稿](entries/17-browser-api.md) |
+| 11-037 | Credential Management API | C | [個別初稿](entries/17-browser-api.md) |
+| 11-038 | Web Bluetooth | C | [個別初稿](entries/17-browser-api.md) |
+| 11-039 | WebUSB | C | [個別初稿](entries/17-browser-api.md) |
+| 11-040 | Web Serial | C | [個別初稿](entries/17-browser-api.md) |
+| 11-041 | Navigation Preload | C | [個別初稿](entries/17-browser-api.md) |
+| 11-042 | AbortSignal | C | [個別初稿](entries/17-browser-api.md) |
+| 11-043 | AbortSignal.timeout | C | [個別初稿](entries/17-browser-api.md) |
+| 11-044 | AbortSignal.any | C | [個別初稿](entries/17-browser-api.md) |
+| 11-045 | Fetchのcredentials | C | [個別初稿](entries/17-browser-api.md) |
+| 11-046 | Fetchのmode | C | [個別初稿](entries/17-browser-api.md) |
+| 11-047 | Fetchのredirect | C | [個別初稿](entries/17-browser-api.md) |
+| 11-048 | Fetchのcache | C | [個別初稿](entries/17-browser-api.md) |
+| 11-049 | RequestとResponse | C | [個別初稿](entries/17-browser-api.md) |
+| 11-050 | Headers API | C | [個別初稿](entries/17-browser-api.md) |
+| 11-051 | ReadableStream BYOB | C | [個別初稿](entries/17-browser-api.md) |
+| 11-052 | Compression Streams | C | [個別初稿](entries/17-browser-api.md) |
+| 11-053 | TextEncoder | C | [個別初稿](entries/17-browser-api.md) |
+| 11-054 | TextDecoder | C | [個別初稿](entries/17-browser-api.md) |
+| 11-055 | Web Crypto API | C | [個別初稿](entries/17-browser-api.md) |
+| 11-056 | PerformanceObserver | C | [個別初稿](entries/17-browser-api.md) |
+| 11-057 | ReportingObserver | C | [個別初稿](entries/17-browser-api.md) |
+| 11-058 | Payment Request API | C | [個別初稿](entries/17-browser-api.md) |
+| 11-059 | URLPattern | C | [個別初稿](entries/17-browser-api.md) |
+| 11-060 | Intl.Segmenter | C | [個別初稿](entries/17-browser-api.md) |
+| 11-061 | Scheduler API | C | [個別初稿](entries/17-browser-api.md) |
 
 ## 12 ブラウザストレージ
 
@@ -593,23 +593,23 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 |---|---|---|---|
 | 12-001 | Cookie | A | [個別初稿](entries/02-browser.md) |
 | 12-002 | LocalStorage | A | [個別初稿](entries/02-browser.md) |
-| 12-003 | SessionStorage | B | 未執筆 |
-| 12-004 | IndexedDB | B | 未執筆 |
-| 12-005 | Cache API | B | 未執筆 |
-| 12-006 | Storage API | B | 未執筆 |
-| 12-007 | Storage Quota | B | 未執筆 |
-| 12-008 | Storage Eviction | B | 未執筆 |
-| 12-009 | Storage Partitioning | B | 未執筆 |
-| 12-010 | Origin Private File System | B | 未執筆 |
-| 12-011 | 永続ストレージ | B | 未執筆 |
-| 12-012 | HTTPキャッシュとCache APIの違い | C | 未執筆 |
-| 12-013 | Cookieのサイズ制限 | C | 未執筆 |
-| 12-014 | IndexedDB Transaction | C | 未執筆 |
-| 12-015 | IndexedDB Object Store | C | 未執筆 |
-| 12-016 | IndexedDB Index | C | 未執筆 |
-| 12-017 | Storage Access API | C | 未執筆 |
-| 12-018 | Storage Buckets | C | 未執筆 |
-| 12-019 | タブ間のストレージイベント | C | 未執筆 |
+| 12-003 | SessionStorage | B | [個別初稿](entries/18-browser-storage.md) |
+| 12-004 | IndexedDB | B | [個別初稿](entries/18-browser-storage.md) |
+| 12-005 | Cache API | B | [個別初稿](entries/18-browser-storage.md) |
+| 12-006 | Storage API | B | [個別初稿](entries/18-browser-storage.md) |
+| 12-007 | Storage Quota | B | [個別初稿](entries/18-browser-storage.md) |
+| 12-008 | Storage Eviction | B | [個別初稿](entries/18-browser-storage.md) |
+| 12-009 | Storage Partitioning | B | [個別初稿](entries/18-browser-storage.md) |
+| 12-010 | Origin Private File System | B | [個別初稿](entries/18-browser-storage.md) |
+| 12-011 | 永続ストレージ | B | [個別初稿](entries/18-browser-storage.md) |
+| 12-012 | HTTPキャッシュとCache APIの違い | C | [個別初稿](entries/18-browser-storage.md) |
+| 12-013 | Cookieのサイズ制限 | C | [個別初稿](entries/18-browser-storage.md) |
+| 12-014 | IndexedDB Transaction | C | [個別初稿](entries/18-browser-storage.md) |
+| 12-015 | IndexedDB Object Store | C | [個別初稿](entries/18-browser-storage.md) |
+| 12-016 | IndexedDB Index | C | [個別初稿](entries/18-browser-storage.md) |
+| 12-017 | Storage Access API | C | [個別初稿](entries/18-browser-storage.md) |
+| 12-018 | Storage Buckets | C | [個別初稿](entries/18-browser-storage.md) |
+| 12-019 | タブ間のストレージイベント | C | [個別初稿](entries/18-browser-storage.md) |
 
 ## 13 レンダリング・フロントエンド
 
@@ -619,128 +619,128 @@ A: 必須候補、B: 実務候補、C: 発展候補、F: 基本情報との重�
 | 13-002 | SSG | A | [個別初稿](entries/02-browser.md) |
 | 13-003 | ISR | A | [個別初稿](entries/02-browser.md) |
 | 13-004 | ハイドレーション | A | [個別初稿](entries/02-browser.md) |
-| 13-005 | Hydration Mismatch | B | 未執筆 |
-| 13-006 | Streaming SSR | B | 未執筆 |
-| 13-007 | Partial Hydration | B | 未執筆 |
-| 13-008 | Progressive Hydration | B | 未執筆 |
-| 13-009 | Resumability | B | 未執筆 |
-| 13-010 | React Server Components | B | 未執筆 |
-| 13-011 | Server Actions | B | 未執筆 |
-| 13-012 | Islands Architecture | B | 未執筆 |
-| 13-013 | 仮想DOM | B | 未執筆 |
-| 13-014 | Reconciliation | B | 未執筆 |
-| 13-015 | Fiber | B | 未執筆 |
-| 13-016 | Signals | B | 未執筆 |
-| 13-017 | ルーティング | B | 未執筆 |
-| 13-018 | SPA | B | 未執筆 |
-| 13-019 | MPA | B | 未執筆 |
-| 13-020 | Soft Navigation | B | 未執筆 |
-| 13-021 | Code Splitting | C | 未執筆 |
-| 13-022 | Lazy Loading | C | 未執筆 |
-| 13-023 | Progressive Enhancement | C | 未執筆 |
-| 13-024 | Graceful Degradation | C | 未執筆 |
-| 13-025 | Micro Frontends | C | 未執筆 |
-| 13-026 | Module Federation | C | 未執筆 |
-| 13-027 | Server-side Routing | C | 未執筆 |
-| 13-028 | Client-side Routing | C | 未執筆 |
-| 13-029 | Route-based Code Splitting | C | 未執筆 |
-| 13-030 | サーバーコンポーネント境界 | C | 未執筆 |
-| 13-031 | クライアントコンポーネント境界 | C | 未執筆 |
-| 13-032 | Server Actionの認可 | C | 未執筆 |
-| 13-033 | レンダリングウォーターフォール | C | 未執筆 |
-| 13-034 | Partial Prerendering | C | 未執筆 |
-| 13-035 | Edge Rendering | C | 未執筆 |
+| 13-005 | Hydration Mismatch | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-006 | Streaming SSR | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-007 | Partial Hydration | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-008 | Progressive Hydration | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-009 | Resumability | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-010 | React Server Components | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-011 | Server Actions | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-012 | Islands Architecture | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-013 | 仮想DOM | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-014 | Reconciliation | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-015 | Fiber | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-016 | Signals | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-017 | ルーティング | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-018 | SPA | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-019 | MPA | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-020 | Soft Navigation | B | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-021 | Code Splitting | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-022 | Lazy Loading | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-023 | Progressive Enhancement | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-024 | Graceful Degradation | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-025 | Micro Frontends | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-026 | Module Federation | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-027 | Server-side Routing | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-028 | Client-side Routing | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-029 | Route-based Code Splitting | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-030 | サーバーコンポーネント境界 | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-031 | クライアントコンポーネント境界 | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-032 | Server Actionの認可 | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-033 | レンダリングウォーターフォール | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-034 | Partial Prerendering | C | [個別初稿](entries/19-frontend-rendering.md) |
+| 13-035 | Edge Rendering | C | [個別初稿](entries/19-frontend-rendering.md) |
 
 ## 14 状態管理
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 14-001 | ローカルステート | B | 未執筆 |
-| 14-002 | グローバルステート | B | 未執筆 |
-| 14-003 | サーバーステート | B | 未執筆 |
-| 14-004 | 派生状態 | B | 未執筆 |
-| 14-005 | イミュータビリティ | B | 未執筆 |
-| 14-006 | リアクティビティ | B | 未執筆 |
-| 14-007 | メモ化 | B | 未執筆 |
-| 14-008 | セレクタ | B | 未執筆 |
-| 14-009 | 状態マシン | B | 未執筆 |
-| 14-010 | Statechart | B | 未執筆 |
-| 14-011 | Optimistic UI | B | 未執筆 |
-| 14-012 | ステールデータ | B | 未執筆 |
-| 14-013 | Query Invalidation | B | 未執筆 |
-| 14-014 | Request Deduplication | B | 未執筆 |
-| 14-015 | Cache Normalization | C | 未執筆 |
-| 14-016 | Undo/Redo | C | 未執筆 |
-| 14-017 | 時間旅行デバッグ | C | 未執筆 |
-| 14-018 | 状態の単一情報源 | C | 未執筆 |
-| 14-019 | 状態の永続化 | C | 未執筆 |
-| 14-020 | Selector Memoization | C | 未執筆 |
-| 14-021 | キャッシュキー設計 | C | 未執筆 |
-| 14-022 | Stale Time | C | 未執筆 |
-| 14-023 | Background Refetch | C | 未執筆 |
-| 14-024 | リクエストキャンセル | C | 未執筆 |
-| 14-025 | Optimistic Update Rollback | C | 未執筆 |
+| 14-001 | ローカルステート | B | [個別初稿](entries/20-state-management.md) |
+| 14-002 | グローバルステート | B | [個別初稿](entries/20-state-management.md) |
+| 14-003 | サーバーステート | B | [個別初稿](entries/20-state-management.md) |
+| 14-004 | 派生状態 | B | [個別初稿](entries/20-state-management.md) |
+| 14-005 | イミュータビリティ | B | [個別初稿](entries/20-state-management.md) |
+| 14-006 | リアクティビティ | B | [個別初稿](entries/20-state-management.md) |
+| 14-007 | メモ化 | B | [個別初稿](entries/20-state-management.md) |
+| 14-008 | セレクタ | B | [個別初稿](entries/20-state-management.md) |
+| 14-009 | 状態マシン | B | [個別初稿](entries/20-state-management.md) |
+| 14-010 | Statechart | B | [個別初稿](entries/20-state-management.md) |
+| 14-011 | Optimistic UI | B | [個別初稿](entries/20-state-management.md) |
+| 14-012 | ステールデータ | B | [個別初稿](entries/20-state-management.md) |
+| 14-013 | Query Invalidation | B | [個別初稿](entries/20-state-management.md) |
+| 14-014 | Request Deduplication | B | [個別初稿](entries/20-state-management.md) |
+| 14-015 | Cache Normalization | C | [個別初稿](entries/20-state-management.md) |
+| 14-016 | Undo/Redo | C | [個別初稿](entries/20-state-management.md) |
+| 14-017 | 時間旅行デバッグ | C | [個別初稿](entries/20-state-management.md) |
+| 14-018 | 状態の単一情報源 | C | [個別初稿](entries/20-state-management.md) |
+| 14-019 | 状態の永続化 | C | [個別初稿](entries/20-state-management.md) |
+| 14-020 | Selector Memoization | C | [個別初稿](entries/20-state-management.md) |
+| 14-021 | キャッシュキー設計 | C | [個別初稿](entries/20-state-management.md) |
+| 14-022 | Stale Time | C | [個別初稿](entries/20-state-management.md) |
+| 14-023 | Background Refetch | C | [個別初稿](entries/20-state-management.md) |
+| 14-024 | リクエストキャンセル | C | [個別初稿](entries/20-state-management.md) |
+| 14-025 | Optimistic Update Rollback | C | [個別初稿](entries/20-state-management.md) |
 
 ## 15 UI設計
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 15-001 | デザインシステム | B | 未執筆 |
-| 15-002 | デザイントークン | B | 未執筆 |
-| 15-003 | Atomic Design | B | 未執筆 |
-| 15-004 | Headless UI | B | 未執筆 |
-| 15-005 | Controlled Component | B | 未執筆 |
-| 15-006 | Uncontrolled Component | B | 未執筆 |
-| 15-007 | Compound Component | B | 未執筆 |
-| 15-008 | Composition | B | 未執筆 |
-| 15-009 | Slot Pattern | B | 未執筆 |
-| 15-010 | Portal | B | 未執筆 |
-| 15-011 | Error Boundary | B | 未執筆 |
-| 15-012 | Suspense | B | 未執筆 |
-| 15-013 | Skeleton UI | B | 未執筆 |
-| 15-014 | Empty State | B | 未執筆 |
-| 15-015 | Loading State | B | 未執筆 |
-| 15-016 | フォーカス管理 | C | 未執筆 |
-| 15-017 | レスポンシブデザイン | C | 未執筆 |
-| 15-018 | Fluid Design | C | 未執筆 |
-| 15-019 | Storybook | C | 未執筆 |
-| 15-020 | コンポーネントカタログ | C | 未執筆 |
-| 15-021 | フォーム状態管理 | C | 未執筆 |
-| 15-022 | Roving Tabindex | C | 未執筆 |
-| 15-023 | Focus Restoration | C | 未執筆 |
-| 15-024 | Virtual List | C | 未執筆 |
-| 15-025 | Infinite Scroll | C | 未執筆 |
-| 15-026 | テーマ切替 | C | 未執筆 |
-| 15-027 | ダークモード | C | 未執筆 |
+| 15-001 | デザインシステム | B | [個別初稿](entries/21-ui-design.md) |
+| 15-002 | デザイントークン | B | [個別初稿](entries/21-ui-design.md) |
+| 15-003 | Atomic Design | B | [個別初稿](entries/21-ui-design.md) |
+| 15-004 | Headless UI | B | [個別初稿](entries/21-ui-design.md) |
+| 15-005 | Controlled Component | B | [個別初稿](entries/21-ui-design.md) |
+| 15-006 | Uncontrolled Component | B | [個別初稿](entries/21-ui-design.md) |
+| 15-007 | Compound Component | B | [個別初稿](entries/21-ui-design.md) |
+| 15-008 | Composition | B | [個別初稿](entries/21-ui-design.md) |
+| 15-009 | Slot Pattern | B | [個別初稿](entries/21-ui-design.md) |
+| 15-010 | Portal | B | [個別初稿](entries/21-ui-design.md) |
+| 15-011 | Error Boundary | B | [個別初稿](entries/21-ui-design.md) |
+| 15-012 | Suspense | B | [個別初稿](entries/21-ui-design.md) |
+| 15-013 | Skeleton UI | B | [個別初稿](entries/21-ui-design.md) |
+| 15-014 | Empty State | B | [個別初稿](entries/21-ui-design.md) |
+| 15-015 | Loading State | B | [個別初稿](entries/21-ui-design.md) |
+| 15-016 | フォーカス管理 | C | [個別初稿](entries/21-ui-design.md) |
+| 15-017 | レスポンシブデザイン | C | [個別初稿](entries/21-ui-design.md) |
+| 15-018 | Fluid Design | C | [個別初稿](entries/21-ui-design.md) |
+| 15-019 | Storybook | C | [個別初稿](entries/21-ui-design.md) |
+| 15-020 | コンポーネントカタログ | C | [個別初稿](entries/21-ui-design.md) |
+| 15-021 | フォーム状態管理 | C | [個別初稿](entries/21-ui-design.md) |
+| 15-022 | Roving Tabindex | C | [個別初稿](entries/21-ui-design.md) |
+| 15-023 | Focus Restoration | C | [個別初稿](entries/21-ui-design.md) |
+| 15-024 | Virtual List | C | [個別初稿](entries/21-ui-design.md) |
+| 15-025 | Infinite Scroll | C | [個別初稿](entries/21-ui-design.md) |
+| 15-026 | テーマ切替 | C | [個別初稿](entries/21-ui-design.md) |
+| 15-027 | ダークモード | C | [個別初稿](entries/21-ui-design.md) |
 
 ## 16 PWA
 
 | ID | 用語 | 暫定優先度 | 状態 |
 |---|---|---|---|
-| 16-001 | PWA | B | 未執筆 |
-| 16-002 | Web App Manifest | B | 未執筆 |
-| 16-003 | App Shell | B | 未執筆 |
-| 16-004 | オフラインファースト | B | 未執筆 |
-| 16-005 | Background Sync | B | 未執筆 |
-| 16-006 | Periodic Background Sync | B | 未執筆 |
-| 16-007 | Cache First | B | 未執筆 |
-| 16-008 | Network First | B | 未執筆 |
-| 16-009 | Network Only | B | 未執筆 |
-| 16-010 | Cache Only | B | 未執筆 |
-| 16-011 | Stale While Revalidate | B | 未執筆 |
-| 16-012 | Service Worker Lifecycle | B | 未執筆 |
-| 16-013 | Service Worker更新 | B | 未執筆 |
-| 16-014 | Installability | B | 未執筆 |
-| 16-015 | Offline Fallback | C | 未執筆 |
-| 16-016 | Web App Manifest Scope | C | 未執筆 |
-| 16-017 | Service Worker Scope | C | 未執筆 |
-| 16-018 | Service Worker Registration | C | 未執筆 |
-| 16-019 | Service Worker Skip Waiting | C | 未執筆 |
-| 16-020 | Clients Claim | C | 未執筆 |
-| 16-021 | Push Subscription | C | 未執筆 |
-| 16-022 | VAPID | C | 未執筆 |
-| 16-023 | Web Push暗号化 | C | 未執筆 |
-| 16-024 | オフライン時の競合解決 | C | 未執筆 |
+| 16-001 | PWA | B | [個別初稿](entries/22-pwa.md) |
+| 16-002 | Web App Manifest | B | [個別初稿](entries/22-pwa.md) |
+| 16-003 | App Shell | B | [個別初稿](entries/22-pwa.md) |
+| 16-004 | オフラインファースト | B | [個別初稿](entries/22-pwa.md) |
+| 16-005 | Background Sync | B | [個別初稿](entries/22-pwa.md) |
+| 16-006 | Periodic Background Sync | B | [個別初稿](entries/22-pwa.md) |
+| 16-007 | Cache First | B | [個別初稿](entries/22-pwa.md) |
+| 16-008 | Network First | B | [個別初稿](entries/22-pwa.md) |
+| 16-009 | Network Only | B | [個別初稿](entries/22-pwa.md) |
+| 16-010 | Cache Only | B | [個別初稿](entries/22-pwa.md) |
+| 16-011 | Stale While Revalidate | B | [個別初稿](entries/22-pwa.md) |
+| 16-012 | Service Worker Lifecycle | B | [個別初稿](entries/22-pwa.md) |
+| 16-013 | Service Worker更新 | B | [個別初稿](entries/22-pwa.md) |
+| 16-014 | Installability | B | [個別初稿](entries/22-pwa.md) |
+| 16-015 | Offline Fallback | C | [個別初稿](entries/22-pwa.md) |
+| 16-016 | Web App Manifest Scope | C | [個別初稿](entries/22-pwa.md) |
+| 16-017 | Service Worker Scope | C | [個別初稿](entries/22-pwa.md) |
+| 16-018 | Service Worker Registration | C | [個別初稿](entries/22-pwa.md) |
+| 16-019 | Service Worker Skip Waiting | C | [個別初稿](entries/22-pwa.md) |
+| 16-020 | Clients Claim | C | [個別初稿](entries/22-pwa.md) |
+| 16-021 | Push Subscription | C | [個別初稿](entries/22-pwa.md) |
+| 16-022 | VAPID | C | [個別初稿](entries/22-pwa.md) |
+| 16-023 | Web Push暗号化 | C | [個別初稿](entries/22-pwa.md) |
+| 16-024 | オフライン時の競合解決 | C | [個別初稿](entries/22-pwa.md) |
 
 ## 17 ブラウザセキュリティ
 
